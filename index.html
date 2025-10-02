@@ -1,0 +1,2685 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <h1>👋 Hello World!</h1><!DOCTYPE html>
+
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Whisper - Прикраси з натуральних каменів</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .stone-card {
+            transition: all 0.3s ease;
+        }
+        .stone-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        .chakra-section {
+            border-left: 4px solid;
+            padding-left: 1rem;
+        }
+        .root-chakra { border-color: #dc2626; }
+        .sacral-chakra { border-color: #ea580c; }
+        .solar-chakra { border-color: #eab308; }
+        .heart-chakra { border-color: #16a34a; }
+        .throat-chakra { border-color: #2563eb; }
+        .third-eye-chakra { border-color: #7c3aed; }
+        .crown-chakra { border-color: #9333ea; }
+        .photo-upload-area {
+            border: 2px dashed #d1d5db;
+            transition: all 0.3s ease;
+        }
+        .photo-upload-area:hover {
+            border-color: #667eea;
+            background-color: #f8fafc;
+        }
+        .floating-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .pulse-glow {
+            animation: pulse-glow 2s ease-in-out infinite alternate;
+        }
+        @keyframes pulse-glow {
+            from { box-shadow: 0 0 20px rgba(102, 126, 234, 0.3); }
+            to { box-shadow: 0 0 30px rgba(102, 126, 234, 0.6); }
+        }
+        .sparkle {
+            position: relative;
+            overflow: hidden;
+        }
+        .sparkle::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.3), transparent);
+            transform: rotate(45deg);
+            animation: sparkle 3s linear infinite;
+        }
+        @keyframes sparkle {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+        #daily-stone-emoji, #daily-stone-name, #daily-stone-message {
+            transition: opacity 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Hero Cover Section -->
+    <section class="min-h-screen relative overflow-hidden bg-white">
+        <!-- Animated Background Elements -->
+        <div class="absolute inset-0">
+            <div class="floating-crystal absolute top-20 left-10 text-6xl opacity-20 floating-animation">💎</div>
+            <div class="floating-crystal absolute top-40 right-20 text-4xl opacity-15 floating-animation" style="animation-delay: 1s;">🔮</div>
+            <div class="floating-crystal absolute bottom-32 left-1/4 text-5xl opacity-20 floating-animation" style="animation-delay: 2s;">✨</div>
+            <div class="floating-crystal absolute top-1/3 right-1/3 text-3xl opacity-15 floating-animation" style="animation-delay: 0.5s;">🌙</div>
+            <div class="floating-crystal absolute bottom-20 right-10 text-4xl opacity-15 floating-animation" style="animation-delay: 1.5s;">⭐</div>
+        </div>
+        
+        <!-- Navigation -->
+        <nav class="relative z-10 p-6">
+            <div class="container mx-auto flex justify-between items-center">
+                <div class="text-purple-800 font-bold text-xl">🌿 Nature Whisper</div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 text-purple-700">
+                    <a href="#properties" class="hover:text-purple-900 transition-colors relative group">
+                        Властивості
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-purple-600 transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#catalog" class="hover:text-purple-900 transition-colors relative group">
+                        Каталог
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-purple-600 transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#about-me" class="hover:text-purple-900 transition-colors relative group">
+                        Про мене
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-purple-600 transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#availability" class="hover:text-purple-900 transition-colors relative group">
+                        Наявність
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-purple-600 transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#individual" class="hover:text-purple-900 transition-colors relative group">
+                        Замовлення
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-purple-600 transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#chakra-test" class="hover:text-purple-900 transition-colors relative group">
+                        🔮 Тести
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-purple-600 transition-all group-hover:w-full"></span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button onclick="toggleMobileMenu()" class="md:hidden text-purple-700 hover:text-purple-900 transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 right-0 bg-white shadow-lg rounded-b-lg mx-6 mt-2">
+                <div class="py-4 space-y-2">
+                    <a href="#properties" onclick="closeMobileMenu()" class="block px-4 py-2 text-purple-700 hover:bg-purple-50 hover:text-purple-900 transition-colors">Властивості</a>
+                    <a href="#catalog" onclick="closeMobileMenu()" class="block px-4 py-2 text-purple-700 hover:bg-purple-50 hover:text-purple-900 transition-colors">Каталог</a>
+                    <a href="#about-me" onclick="closeMobileMenu()" class="block px-4 py-2 text-purple-700 hover:bg-purple-50 hover:text-purple-900 transition-colors">Про мене</a>
+                    <a href="#availability" onclick="closeMobileMenu()" class="block px-4 py-2 text-purple-700 hover:bg-purple-50 hover:text-purple-900 transition-colors">Наявність</a>
+                    <a href="#individual" onclick="closeMobileMenu()" class="block px-4 py-2 text-purple-700 hover:bg-purple-50 hover:text-purple-900 transition-colors">Замовлення</a>
+                    <a href="#chakra-test" onclick="closeMobileMenu()" class="block px-4 py-2 text-purple-700 hover:bg-purple-50 hover:text-purple-900 transition-colors">🔮 Тести</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Hero Content -->
+        <div class="relative z-10 flex items-center justify-center min-h-screen text-center text-gray-800 px-4">
+            <div class="max-w-4xl">
+                <!-- Main Title -->
+                <h1 class="text-6xl md:text-8xl font-bold mb-6 bg-gradient-to-r from-purple-300 via-pink-300 to-blue-300 bg-clip-text text-transparent leading-tight">
+                    Nature Whisper
+                </h1>
+                
+                <!-- Subtitle -->
+                <p class="text-2xl md:text-3xl mb-4 text-purple-600 font-light">
+                    Мистецтво, що говорить з душею
+                </p>
+                
+                <!-- Artistic Quote -->
+                <div class="mb-8 space-y-2">
+                    <p class="text-lg md:text-xl text-gray-600 italic">
+                        "Кожен камінь - це поезія природи, написана мільйонами років"
+                    </p>
+                    <p class="text-md text-purple-500">
+                        Створюємо прикраси, що резонують з вашою енергією
+                    </p>
+                </div>
+
+                <!-- Crystal Energy Indicators -->
+                <div class="flex justify-center space-x-8 mb-12">
+                    <div class="text-center">
+                        <div class="text-4xl mb-2 pulse-glow">💎</div>
+                        <p class="text-sm text-gray-600">Натуральні камені</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-2 pulse-glow" style="animation-delay: 0.5s;">✨</div>
+                        <p class="text-sm text-gray-600">Енергетичні властивості</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-2 pulse-glow" style="animation-delay: 1s;">🎨</div>
+                        <p class="text-sm text-gray-600">Унікальний дизайн</p>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="space-y-4 md:space-y-0 md:space-x-6 md:flex md:justify-center">
+                    <button onclick="scrollToSection('catalog')" class="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white px-8 py-4 rounded-full text-lg font-semibold transition-all transform hover:scale-105 shadow-lg">
+                        Переглянути каталог
+                    </button>
+                    <button onclick="scrollToSection('individual')" class="border-2 border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white px-8 py-4 rounded-full text-lg font-semibold transition-all transform hover:scale-105">
+                        Створити унікальну прикрасу
+                    </button>
+                </div>
+
+                <!-- Scroll Indicator -->
+                <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+                    <div class="text-purple-600 text-2xl">↓</div>
+                    <p class="text-purple-600 text-sm mt-2">Дізнайтеся більше</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-gray-800 mb-6">Властивості натуральних каменів</h2>
+            <p class="text-xl text-gray-600 mb-8">Кожен камінь несе унікальну енергію та енергетичні властивості</p>
+            
+            <!-- Energy Properties -->
+            <div class="grid md:grid-cols-4 gap-6 mb-12">
+                <div class="bg-gradient-to-br from-blue-100 to-blue-200 p-6 rounded-lg cursor-pointer stone-card sparkle pulse-glow" onclick="showStones('confidence')">
+                    <div class="text-4xl mb-4 floating-animation">💎</div>
+                    <h3 class="text-lg font-semibold text-blue-800">Впевненість</h3>
+                </div>
+                <div class="bg-gradient-to-br from-green-100 to-green-200 p-6 rounded-lg cursor-pointer stone-card sparkle pulse-glow" onclick="showStones('money')">
+                    <div class="text-4xl mb-4 floating-animation" style="animation-delay: 0.5s;">💰</div>
+                    <h3 class="text-lg font-semibold text-green-800">Гроші</h3>
+                </div>
+                <div class="bg-gradient-to-br from-pink-100 to-pink-200 p-6 rounded-lg cursor-pointer stone-card sparkle pulse-glow" onclick="showStones('love')">
+                    <div class="text-4xl mb-4 floating-animation" style="animation-delay: 1s;">💖</div>
+                    <h3 class="text-lg font-semibold text-pink-800">Кохання</h3>
+                </div>
+                <div class="bg-gradient-to-br from-purple-100 to-purple-200 p-6 rounded-lg cursor-pointer stone-card sparkle pulse-glow" onclick="showStones('protection')">
+                    <div class="text-4xl mb-4 floating-animation" style="animation-delay: 1.5s;">🛡️</div>
+                    <h3 class="text-lg font-semibold text-purple-800">Захист</h3>
+                </div>
+            </div>
+
+            <!-- Stone Lists (Hidden by default) -->
+            <div id="stone-lists" class="hidden bg-gray-100 p-6 rounded-lg mb-8">
+                <div id="confidence-stones" class="stone-list hidden">
+                    <h4 class="text-xl font-bold mb-4 text-blue-800">Камені для впевненості:</h4>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="text-center">Тигрове око</div>
+                        <div class="text-center">Цитрин</div>
+                        <div class="text-center">Карнеліан</div>
+                    </div>
+                </div>
+                <div id="money-stones" class="stone-list hidden">
+                    <h4 class="text-xl font-bold mb-4 text-green-800">Камені для грошей:</h4>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="text-center">Піріт</div>
+                        <div class="text-center">Зелений авантюрин</div>
+                        <div class="text-center">Цитрин</div>
+                    </div>
+                </div>
+                <div id="love-stones" class="stone-list hidden">
+                    <h4 class="text-xl font-bold mb-4 text-pink-800">Камені для кохання:</h4>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="text-center">Рожевий кварц</div>
+                        <div class="text-center">Родоніт</div>
+                        <div class="text-center">Малахіт</div>
+                    </div>
+                </div>
+                <div id="protection-stones" class="stone-list hidden">
+                    <h4 class="text-xl font-bold mb-4 text-purple-800">Камені для захисту:</h4>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="text-center">Чорний турмалін</div>
+                        <div class="text-center">Обсидіан</div>
+                        <div class="text-center">Гематит</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-yellow-50 p-6 rounded-lg mb-8">
+                <h3 class="text-xl font-semibold mb-4">Більшість прикрас творяться індивідуально</h3>
+                <p class="text-gray-700 mb-4">Ціна формується від типу прикраси</p>
+                <p class="text-gray-700 mb-4">Тривалість: 1-10 днів, домовляємося в директі</p>
+                <button onclick="scrollToSection('individual')" class="bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 transition-colors mr-4">Замовити індивідуально</button>
+                <a href="#catalog" class="text-purple-600 hover:text-purple-800 underline">Переглянути каталог</a>
+            </div>
+
+            <div class="bg-gradient-to-r from-purple-100 to-pink-100 p-6 rounded-lg">
+                <h3 class="text-xl font-semibold mb-4">✨ Спеціальна пропозиція</h3>
+                <p class="text-gray-700 mb-4">Створю прикрасу під твій запрос інтуїтивно</p>
+                <button onclick="scrollToSection('individual')" class="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-8 py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition-all">Замовити</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stone Properties by Chakras -->
+    <section id="properties" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Камені по чакрам</h2>
+            
+            <!-- Root Chakra -->
+            <div class="chakra-section root-chakra mb-8 bg-white p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4 text-red-600">🔴 Коренева чакра (Муладхара)</h3>
+                <div class="grid md:grid-cols-4 gap-4">
+                    <div class="text-center stone-card bg-red-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('hematite')">
+                        <div class="w-16 h-16 bg-red-800 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Гематит</h4>
+                        <p class="text-sm text-gray-600">Заземлення, стабільність</p>
+                    </div>
+                    <div class="text-center stone-card bg-red-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('black-tourmaline')">
+                        <div class="w-16 h-16 bg-gray-800 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Чорний турмалін</h4>
+                        <p class="text-sm text-gray-600">Захист, очищення</p>
+                    </div>
+                    <div class="text-center stone-card bg-red-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('red-jasper')">
+                        <div class="w-16 h-16 bg-red-600 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Червона яшма</h4>
+                        <p class="text-sm text-gray-600">Сила, витривалість</p>
+                    </div>
+                    <div class="text-center stone-card bg-red-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('obsidian')">
+                        <div class="w-16 h-16 bg-gray-700 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Обсидіан</h4>
+                        <p class="text-sm text-gray-600">Захист, правда</p>
+                    </div>
+                    <div class="text-center stone-card bg-red-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('red-agate')">
+                        <div class="w-16 h-16 bg-red-500 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Червоний агат</h4>
+                        <p class="text-sm text-gray-600">Сила, стабільність</p>
+                    </div>
+                    <div class="text-center stone-card bg-red-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('smoky-quartz')">
+                        <div class="w-16 h-16 bg-gray-600 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Раухтопаз</h4>
+                        <p class="text-sm text-gray-600">Заземлення, очищення</p>
+                    </div>
+                    <div class="text-center stone-card bg-red-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('garnet')">
+                        <div class="w-16 h-16 bg-red-700 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Гранат</h4>
+                        <p class="text-sm text-gray-600">Пристрасть, енергія</p>
+                    </div>
+                    <div class="text-center stone-card bg-red-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('bloodstone')">
+                        <div class="w-16 h-16 bg-green-800 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Кровавик</h4>
+                        <p class="text-sm text-gray-600">Мужність, життєва сила</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sacral Chakra -->
+            <div class="chakra-section sacral-chakra mb-8 bg-white p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4 text-orange-600">🟠 Сакральна чакра (Свадхістхана)</h3>
+                <div class="grid md:grid-cols-4 gap-4">
+                    <div class="text-center stone-card bg-orange-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('carnelian')">
+                        <div class="w-16 h-16 bg-orange-600 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Карнеліан</h4>
+                        <p class="text-sm text-gray-600">Творчість, пристрасть</p>
+                    </div>
+                    <div class="text-center stone-card bg-orange-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('orange-calcite')">
+                        <div class="w-16 h-16 bg-orange-400 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Помаранчевий кальцит</h4>
+                        <p class="text-sm text-gray-600">Радість, енергія</p>
+                    </div>
+                    <div class="text-center stone-card bg-orange-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('tigers-eye')">
+                        <div class="w-16 h-16 bg-yellow-700 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Тигрове око</h4>
+                        <p class="text-sm text-gray-600">Впевненість, баланс</p>
+                    </div>
+                    <div class="text-center stone-card bg-orange-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('sunstone')">
+                        <div class="w-16 h-16 bg-red-400 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Сонячний камінь</h4>
+                        <p class="text-sm text-gray-600">Оптимізм, лідерство</p>
+                    </div>
+                    <div class="text-center stone-card bg-orange-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('carnelian-agate')">
+                        <div class="w-16 h-16 bg-orange-500 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Сердолік</h4>
+                        <p class="text-sm text-gray-600">Творчість, життєва сила</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Solar Plexus Chakra -->
+            <div class="chakra-section solar-chakra mb-8 bg-white p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4 text-yellow-600">🟡 Сонячне сплетіння (Маніпура)</h3>
+                <div class="grid md:grid-cols-4 gap-4">
+                    <div class="text-center stone-card bg-yellow-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('citrine')">
+                        <div class="w-16 h-16 bg-yellow-400 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Цитрин</h4>
+                        <p class="text-sm text-gray-600">Достаток, впевненість</p>
+                    </div>
+                    <div class="text-center stone-card bg-yellow-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('yellow-topaz')">
+                        <div class="w-16 h-16 bg-yellow-600 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Жовтий топаз</h4>
+                        <p class="text-sm text-gray-600">Ясність, сила волі</p>
+                    </div>
+                    <div class="text-center stone-card bg-yellow-50 p-4 rounded-lg">
+                        <div class="w-16 h-16 bg-yellow-500 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Жовта яшма</h4>
+                        <p class="text-sm text-gray-600">Захист, витривалість</p>
+                    </div>
+                    <div class="text-center stone-card bg-yellow-50 p-4 rounded-lg">
+                        <div class="w-16 h-16 bg-yellow-300 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Золотистий кварц</h4>
+                        <p class="text-sm text-gray-600">Гармонія, баланс</p>
+                    </div>
+                    <div class="text-center stone-card bg-yellow-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('pyrite')">
+                        <div class="w-16 h-16 bg-yellow-600 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Піріт</h4>
+                        <p class="text-sm text-gray-600">Достаток, впевненість</p>
+                    </div>
+                    <div class="text-center stone-card bg-yellow-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('amber')">
+                        <div class="w-16 h-16 bg-amber-500 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Бурштин</h4>
+                        <p class="text-sm text-gray-600">Очищення, життєва сила</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Heart Chakra -->
+            <div class="chakra-section heart-chakra mb-8 bg-white p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4 text-green-600">🟢 Серцева чакра (Анахата)</h3>
+                <div class="grid md:grid-cols-4 gap-4">
+                    <div class="text-center stone-card bg-green-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('rose-quartz')">
+                        <div class="w-16 h-16 bg-pink-400 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Рожевий кварц</h4>
+                        <p class="text-sm text-gray-600">Любов, співчуття</p>
+                    </div>
+                    <div class="text-center stone-card bg-green-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('green-aventurine')">
+                        <div class="w-16 h-16 bg-green-600 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Зелений авантюрин</h4>
+                        <p class="text-sm text-gray-600">Удача, процвітання</p>
+                    </div>
+                    <div class="text-center stone-card bg-green-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('malachite')">
+                        <div class="w-16 h-16 bg-green-800 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Малахіт</h4>
+                        <p class="text-sm text-gray-600">Трансформація, захист</p>
+                    </div>
+                    <div class="text-center stone-card bg-green-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('rhodonite')">
+                        <div class="w-16 h-16 bg-pink-300 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Родоніт</h4>
+                        <p class="text-sm text-gray-600">Зцілення серця, прощення</p>
+                    </div>
+                    <div class="text-center stone-card bg-green-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('jade')">
+                        <div class="w-16 h-16 bg-green-500 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Нефрит</h4>
+                        <p class="text-sm text-gray-600">Гармонія, мудрість</p>
+                    </div>
+                    <div class="text-center stone-card bg-green-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('serpentine')">
+                        <div class="w-16 h-16 bg-green-700 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Змієвик</h4>
+                        <p class="text-sm text-gray-600">Зцілення, відновлення</p>
+                    </div>
+                    <div class="text-center stone-card bg-green-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('amazonite')">
+                        <div class="w-16 h-16 bg-teal-400 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Амазоніт</h4>
+                        <p class="text-sm text-gray-600">Спокій, баланс</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Throat Chakra -->
+            <div class="chakra-section throat-chakra mb-8 bg-white p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4 text-blue-600">🔵 Горлова чакра (Вішудха)</h3>
+                <div class="grid md:grid-cols-4 gap-4">
+                    <div class="text-center stone-card bg-blue-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('blue-calcite')">
+                        <div class="w-16 h-16 bg-blue-400 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Блакитний кальцит</h4>
+                        <p class="text-sm text-gray-600">Спокій, комунікація</p>
+                    </div>
+                    <div class="text-center stone-card bg-blue-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('sodalite')">
+                        <div class="w-16 h-16 bg-blue-600 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Содаліт</h4>
+                        <p class="text-sm text-gray-600">Логіка, правда</p>
+                    </div>
+                    <div class="text-center stone-card bg-blue-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('aquamarine')">
+                        <div class="w-16 h-16 bg-blue-500 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Аквамарин</h4>
+                        <p class="text-sm text-gray-600">Ясність, мужність</p>
+                    </div>
+                    <div class="text-center stone-card bg-blue-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('blue-quartz')">
+                        <div class="w-16 h-16 bg-blue-300 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Блакитний кварц</h4>
+                        <p class="text-sm text-gray-600">Спокій, медитація</p>
+                    </div>
+                    <div class="text-center stone-card bg-blue-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('chalcedony')">
+                        <div class="w-16 h-16 bg-blue-400 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Халцедон</h4>
+                        <p class="text-sm text-gray-600">Комунікація, гармонія</p>
+                    </div>
+                    <div class="text-center stone-card bg-blue-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('angelite')">
+                        <div class="w-16 h-16 bg-blue-200 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Ангеліт</h4>
+                        <p class="text-sm text-gray-600">Ангельський зв'язок, спокій</p>
+                    </div>
+                    <div class="text-center stone-card bg-blue-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('apatite')">
+                        <div class="w-16 h-16 bg-blue-500 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Апатит</h4>
+                        <p class="text-sm text-gray-600">Ясність, мотивація</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Third Eye Chakra -->
+            <div class="chakra-section third-eye-chakra mb-8 bg-white p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4 text-indigo-600">🟣 Третє око (Аджна)</h3>
+                <div class="grid md:grid-cols-4 gap-4">
+                    <div class="text-center stone-card bg-indigo-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('amethyst')">
+                        <div class="w-16 h-16 bg-purple-600 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Аметист</h4>
+                        <p class="text-sm text-gray-600">Інтуїція, духовність</p>
+                    </div>
+                    <div class="text-center stone-card bg-indigo-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('lapis-lazuli')">
+                        <div class="w-16 h-16 bg-indigo-600 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Лазурит</h4>
+                        <p class="text-sm text-gray-600">Мудрість, правда</p>
+                    </div>
+                    <div class="text-center stone-card bg-indigo-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('fluorite')">
+                        <div class="w-16 h-16 bg-purple-500 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Флюорит</h4>
+                        <p class="text-sm text-gray-600">Концентрація, ясність</p>
+                    </div>
+                    <div class="text-center stone-card bg-indigo-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('iolite')">
+                        <div class="w-16 h-16 bg-indigo-500 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Іоліт</h4>
+                        <p class="text-sm text-gray-600">Бачення, напрямок</p>
+                    </div>
+                    <div class="text-center stone-card bg-indigo-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('labradorite')">
+                        <div class="w-16 h-16 bg-gray-500 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Лабрадорит</h4>
+                        <p class="text-sm text-gray-600">Магія, трансформація</p>
+                    </div>
+                    <div class="text-center stone-card bg-indigo-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('ammonite')">
+                        <div class="w-16 h-16 bg-amber-600 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Амоніт</h4>
+                        <p class="text-sm text-gray-600">Древня мудрість, еволюція</p>
+                    </div>
+                    <div class="text-center stone-card bg-indigo-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('sapphire')">
+                        <div class="w-16 h-16 bg-blue-700 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Сапфір</h4>
+                        <p class="text-sm text-gray-600">Мудрість, духовність</p>
+                    </div>
+                    <div class="text-center stone-card bg-indigo-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('azurite')">
+                        <div class="w-16 h-16 bg-blue-800 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Азурит</h4>
+                        <p class="text-sm text-gray-600">Психічні здібності, інтуїція</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Crown Chakra -->
+            <div class="chakra-section crown-chakra mb-8 bg-white p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4 text-purple-600">🟣 Коронна чакра (Сахасрара)</h3>
+                <div class="grid md:grid-cols-4 gap-4">
+                    <div class="text-center stone-card bg-purple-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('clear-quartz')">
+                        <div class="w-16 h-16 bg-white border-2 border-purple-300 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Гірський кришталь</h4>
+                        <p class="text-sm text-gray-600">Чистота, ясність</p>
+                    </div>
+                    <div class="text-center stone-card bg-purple-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('charoite')">
+                        <div class="w-16 h-16 bg-purple-400 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Чароїт</h4>
+                        <p class="text-sm text-gray-600">Трансформація, мудрість</p>
+                    </div>
+                    <div class="text-center stone-card bg-purple-50 p-4 rounded-lg">
+                        <div class="w-16 h-16 bg-purple-300 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Селеніт</h4>
+                        <p class="text-sm text-gray-600">Очищення, зв'язок</p>
+                    </div>
+                    <div class="text-center stone-card bg-purple-50 p-4 rounded-lg">
+                        <div class="w-16 h-16 bg-purple-500 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Лепідоліт</h4>
+                        <p class="text-sm text-gray-600">Спокій, баланс</p>
+                    </div>
+                    <div class="text-center stone-card bg-purple-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('moonstone')">
+                        <div class="w-16 h-16 bg-gray-200 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Місячний камінь</h4>
+                        <p class="text-sm text-gray-600">Інтуїція, жіноча енергія</p>
+                    </div>
+                    <div class="text-center stone-card bg-purple-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('moldavite')">
+                        <div class="w-16 h-16 bg-green-400 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Молдавіт</h4>
+                        <p class="text-sm text-gray-600">Трансформація, космічна енергія</p>
+                    </div>
+                    <div class="text-center stone-card bg-purple-50 p-4 rounded-lg cursor-pointer" onclick="showStoneDetails('phenacite')">
+                        <div class="w-16 h-16 bg-white border-2 border-purple-300 rounded-full mx-auto mb-2"></div>
+                        <h4 class="font-semibold">Фенакіт</h4>
+                        <p class="text-sm text-gray-600">Духовне пробудження</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog -->
+    <section id="catalog" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Каталог прикрас</h2>
+            <div class="grid md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/736x/21/a4/08/21a4086e796be561c6b863ff79588477.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">ПЛЕТЕНИЙ КУЛОН</h3>
+                    <p class="text-gray-600 text-sm mb-3">Унікальний плетений дизайн з натуральними каменями</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-purple-600">від 350 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/736x/45/dd/69/45dd6969647a2a696b44b257faff7182.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">ПЛЕТЕНИЙ ЧОКЕР З КРИСТАЛОМ</h3>
+                    <p class="text-gray-600 text-sm mb-3">Елегантний чокер з кристалами і каменем по центру</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-blue-600">від 500 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/11/eb/80/11eb8035b4c260d982577673920df1ae.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">ПЛЕТЕНИЙ БРАСЛЕТ</h3>
+                    <p class="text-gray-600 text-sm mb-3">Стильний браслет з плетеною основою</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-green-600">від 400 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/736x/eb/fc/7a/ebfc7af1f45bf919144e8be864f21b0d.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">ПЛЕТЕНИЙ БРАСЛЕТ З КАМЕНЕМ</h3>
+                    <p class="text-gray-600 text-sm mb-3">Браслет з кристалами по плетінню та в центрі</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-green-600">від 400 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/55/ef/8e/55ef8e1002e5d0e4cad5c466427a45ed.jpg" 
+                    alt="Фото" 
+                     class=" rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">ЧОКЕР ПЛЕТЕНИЙ</h3>
+                    <p class="text-gray-600 text-sm mb-3">Чокер з натуральними каменями вплетеними з ниткою</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-pink-600">від 450 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-pink-600 text-white py-2 rounded-lg hover:bg-pink-700 transition-colors">Замовити</button>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/736x/e5/15/be/e515be44e49fde09e1047e7e14861185.jpg" 
+                    alt="Фото" 
+                     class=" rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">ЧОКЕР З КАМЕНЕМ</h3>
+                    <p class="text-gray-600 text-sm mb-3">Класичний чокер з натуральними каменями</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-pink-600">від 450 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-pink-600 text-white py-2 rounded-lg hover:bg-pink-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/736x/11/96/00/1196008ffae01c0ed73ab0d56340351c.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">БРАСЛЕТ</h3>
+                    <p class="text-gray-600 text-sm mb-3">Класичний браслет з енергетичними каменями</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-yellow-600">від 350 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-yellow-600 text-white py-2 rounded-lg hover:bg-yellow-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/97/8d/d0/978dd0f9a0b7f8b37e4c7b1caa6b0510.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">ПІДВІСКА ЛАНЦЮЖОК</h3>
+                    <p class="text-gray-600 text-sm mb-3">Підвіска на металевому ланцюжку</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-indigo-600">від 350 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/37/39/2a/37392a65f8976a26253f50cdce7a5762.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">ПІДВІСКА НИТКА</h3>
+                    <p class="text-gray-600 text-sm mb-3">Підвіска на нитці</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-teal-600">від 350 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-teal-600 text-white py-2 rounded-lg hover:bg-teal-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/736x/8f/67/5e/8f675e6a40c8551f7648dd7fa6bce0b7.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">КАБЛУЧКИ</h3>
+                    <p class="text-gray-600 text-sm mb-3">Кільця з натуральними каменями</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-rose-600">від 200 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-rose-600 text-white py-2 rounded-lg hover:bg-rose-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/be/f8/6a/bef86acbd587b064c2bff323a548d792.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">ДІАДЕМИ</h3>
+                    <p class="text-gray-600 text-sm mb-3">Розкішні діадеми з кристалами</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-amber-600">від 600 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-amber-600 text-white py-2 rounded-lg hover:bg-amber-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/736x/c0/6c/75/c06c75a9ae3aad1d1e071d23f6fec1d8.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">СЕРЕЖКИ, МОНОСЕРЕЖКИ</h3>
+                    <p class="text-gray-600 text-sm mb-3">Елегантні сережки та моносережки</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-violet-600">від 180 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-violet-600 text-white py-2 rounded-lg hover:bg-violet-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/736x/2a/00/5c/2a005c1c5be3636a06a51fe6d09c38f0.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">ПРИКРАСА НА ТАЛІЮ</h3>
+                    <p class="text-gray-600 text-sm mb-3">Унікальні прикраси для талії</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-emerald-600">від 800 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-emerald-600 text-white py-2 rounded-lg hover:bg-emerald-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/736x/fb/4b/fb/fb4bfb3bf91193fbea5b165598cead6d.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">КАМІНЬ ОКРЕМО</h3>
+                    <p class="text-gray-600 text-sm mb-3">Натуральні камені без оправи</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-slate-600">від 150 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-slate-600 text-white py-2 rounded-lg hover:bg-slate-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/12/0d/b8/120db821d4d18a0b7ad920199fa7f7b2.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">СТІКЕРПАКИ З КРИСТАЛАМИ</h3>
+                    <p class="text-gray-600 text-sm mb-3">Декоративні стікери з кристалами</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-cyan-600">від 100 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-cyan-600 text-white py-2 rounded-lg hover:bg-cyan-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/5d/19/b1/5d19b10a59bdeb71931729906a45505d.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">ЛУЛА</h3>
+                    <p class="text-gray-600 text-sm mb-3">Енергетичні прикраси у волосся</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-lime-600">від 350 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-lime-600 text-white py-2 rounded-lg hover:bg-lime-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/736x/e4/32/6e/e4326e6fc7a8e078dd80ec57aa07353f.jpg
+                    " class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">БРЕЛОК</h3>
+                    <p class="text-gray-600 text-sm mb-3">Брелки з натуральними каменями</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-orange-600">від 400 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-orange-600 text-white py-2 rounded-lg hover:bg-orange-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/736x/8c/eb/3f/8ceb3f314fee7a01864c426b83333064.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">ЧОКЕР З ПЕРЛИНАМИ</h3>
+                    <p class="text-gray-600 text-sm mb-3">Чокер з натуральними перлами</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-fuchsia-600">від 800 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-fuchsia-600 text-white py-2 rounded-lg hover:bg-fuchsia-700 transition-colors">Замовити</button>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/ab/16/06/ab160658025beb42af399413d8f382f1.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-2">МАЯТНИК</h3>
+                    <p class="text-gray-600 text-sm mb-3">Маятники для медитації та енергопрактик</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-fuchsia-600">від 300 грн</span>
+                    </div>
+                    <button onclick="scrollToSection('individual')" class="w-full bg-fuchsia-600 text-white py-2 rounded-lg hover:bg-fuchsia-700 transition-colors">Замовити</button>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/98/f5/3e/98f53e4010b71896ca21afe99525ffbd.jpg" class="rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2 text-center">І ВСЕ, ЩО ВАША ДУША ЗАБАЖАЄ</h3>
+                    <p class="text-gray-600 text-center mb-4">Створимо будь-яку прикрасу за вашим бажанням</p>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xl font-bold text-fuchsia-600"> ЛЮБОВ </span>
+                    </div>
+                        <button onclick="scrollToSection('individual')" class="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-8 py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition-all">Замовити індивідуально</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about-me" class="py-16 bg-gradient-to-br from-purple-50 to-pink-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Про мене</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <div class="flex flex-col md:flex-row items-center gap-8">
+                        <div class="flex-shrink-0">
+                            <img src="https://i.pinimg.com/736x/e8/57/bd/e857bd745dc7b2618ee72ddb6787ac97.jpg" alt="Фото "
+                            class="w-60 h-50 bg-gradient-to-br rounded-full flex items-center justify-center text-white text-4xl">
+                             
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-4 text-purple-800"> Давайте знайомитись!</h3>
+                            <p class="text-gray-700 mb-4 leading-relaxed">
+                                Я створюю унікальні прикраси з натуральних каменів, кожна з яких несе особливу енергію та красу. 
+                                Моя місія - допомогти вам знайти камінь, який резонує з вашою душею та підтримує на життєвому шляху.
+                            </p>
+                            <p class="text-gray-700 mb-4 leading-relaxed">
+                                Кожна прикраса створюється з любов'ю та увагою до деталей. Я ретельно підбираю камені, 
+                                враховуючи їх енергетичні властивості та естетичну красу.
+                            </p>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">✨ Інтуїтивний підбір каменів</span>
+                                <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full text-sm">💎 Унікальний дизайн</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">🌙 Енергетичне очищення</span>
+                                <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">🌿 Натуральні матеріали</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 text-center space-y-4">
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="https://www.instagram.com/nature.whisperr" target="_blank" rel="noopener noreferrer" 
+                               class="inline-flex items-center bg-gradient-to-r from-purple-600 to-pink-600 text-white px-6 py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition-all">
+                                <span class="mr-2">💎</span>
+                                @nature.whisperr - прикраси
+                            </a>
+                            <a href="https://www.instagram.com/anastas1.ja" target="_blank" rel="noopener noreferrer" 
+                               class="inline-flex items-center bg-gradient-to-r from-pink-600 to-purple-600 text-white px-6 py-3 rounded-lg hover:from-pink-700 hover:to-purple-700 transition-all">
+                                <span class="mr-2">👩‍🎨</span>
+                                @anastas1.ja - я
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Availability Section -->
+    <section id="availability" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Наявність прикрас</h2>
+            <p class="text-center text-gray-600 mb-12">Готові прикраси, які можна замовити прямо зараз</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Available Item 1 -->
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/3e/f9/1d/3ef91d417babfb1ac41637e406fb95de.jpg"class=" flex items-center justify-center">
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold mb-2">ЧОКЕР 7 ЧАКР</h3>
+                        <p class="text-gray-600 text-sm mb-3">Врівноважує заспокоює гармонізує матеріальне та духовне. Камені: Яшма, сердолік, цитрин, авантюрин, аквамарин, лазурит, аметист.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-xl font-bold text-purple-600">500 грн</span>
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs">В наявності</span>
+                        </div>
+                        <button onclick="orderAvailableItem('Чокер 7 чакр', '500 грн')" 
+                                class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                            Замовити
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Available Item 2 -->
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/c6/91/c6/c691c6f702c5e74aa6ac7d27d96bf443.jpg"class=" flex items-center justify-center">
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold mb-2">БРЕЛОК ГАРМОНІЯ</h3>
+                        <p class="text-gray-600 text-sm mb-3">Єднає з собою, Дарує любов до себе. Камені: рожевий кварц, перлини.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-xl font-bold text-purple-600">300 грн</span>
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs">В наявності</span>
+                        </div>
+                        <button onclick="orderAvailableItem('Брелок рожевий кварц', '300 грн')" 
+                                class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                            Замовити
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Available Item 3 -->
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/21/34/81/2134810802173d6e685f8e5b8cbe7a01.jpg"class=" flex items-center justify-center">
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold mb-2">ЧОКЕР ПРОЯВЛЕННЯ</h3>
+                        <p class="text-gray-600 text-sm mb-3">Удача, проявлення, духовне зростання. Камені: аквамарин, авантюрин, лазурит.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-xl font-bold text-purple-600">600 грн</span>
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs">В наявності</span>
+                        </div>
+                        <button onclick="orderAvailableItem('Чокер проявлення', '600 грн')" 
+                                class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                            Замовити
+                        </button>
+                    </div>
+                </div>
+
+
+                <!-- Available Item 4 -->
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/69/99/42/6999423c477b65fe67960d9b452c729d.jpg"class=" flex items-center justify-center">
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold mb-2">БРАСЛЕТ ТАЄМНИЦЯ</h3>
+                        <p class="text-gray-600 text-sm mb-3">Розвиває інтуїцію, допомагає у час перемін. Камінь: лабрадорит.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-xl font-bold text-purple-600">400 грн</span>
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs">В наявності</span>
+                        </div>
+                        <button onclick="orderAvailableItem('Браслет таємниця', '400 грн')" 
+                                class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                            Замовити
+                        </button>
+                    </div>
+                </div>
+
+
+                <!-- Available Item 5 -->
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/09/c4/ef/09c4efdc6229c3f77093c4b1d324c60e.jpg"class=" flex items-center justify-center">
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold mb-2">КУЛОН ЛЕГКІСТЬ</h3>
+                        <p class="text-gray-600 text-sm mb-3">Емоційне очищення, заспокоює, приносить відчуття легкості і спокою, прояву. Камені: аквамарин, гірський кришталь, авантюрин.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-xl font-bold text-purple-600">500 грн</span>
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs">В наявності</span>
+                        </div>
+                        <button onclick="orderAvailableItem('Кулон Легкість', '500 грн')" 
+                                class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                            Замовити
+                        </button>
+                    </div>
+                </div>
+
+
+                <!-- Available Item 6 -->
+                <div class="bg-white rounded-lg shadow-lg p-6 stone-card">
+                    <img src="https://i.pinimg.com/1200x/fd/96/51/fd96515312af9e2db6682f47db00c04b.jpg"class=" flex items-center justify-center">
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold mb-2">КУЛОН ВНУТРІШНЯ СИЛА</h3>
+                        <p class="text-gray-600 text-sm mb-3">Заспокою, дисциплінує, концентрує, захищає. Камені: Лазурит, аквамарин.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-xl font-bold text-purple-600">500 грн</span>
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs">В наявності</span>
+                        </div>
+                        <button onclick="orderAvailableItem('Кулон сила', '500 грн')" 
+                                class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                            Замовити
+                        </button>
+                    </div>
+                </div>
+
+
+            <div class="text-center mt-12" class=" flex items-center justify-center">
+                <p class="text-gray-600 mb-4">Не знайшли те, що шукаєте?</p>
+                <button onclick="scrollToSection('individual')" 
+                        class="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-8 py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition-all">
+                    Замовити індивідуально
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Individual Orders -->
+    <section id="individual" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Індивідуальні замовлення</h2>
+            
+
+
+            <div class="max-w-2xl mx-auto">
+                <div class="bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-lg">
+                    <h3 class="text-2xl font-semibold mb-6 text-center">Створити замовлення</h3>
+                    <form onsubmit="submitOrder(event)" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Ім'я</label>
+                            <input type="text" id="customerName" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Тип прикраси</label>
+                            <select id="jewelryType" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                                <option>Плетений кулон</option>
+                                <option>Плетений чокер</option>
+                                <option>Плетений чокер з каменем по центру</option>
+                                <option>Плетений браслет</option>
+                                <option>Плетений браслет з каменем по центру</option>
+                                <option>Чокер</option>
+                                <option>Чокер з черлинами</option>
+                                <option>Браслет</option>
+                                <option>Підвіска ланцюжок</option>
+                                <option>Підвіска нитка</option>
+                                <option>Каблучки</option>
+                                <option>Діадеми</option>
+                                <option>Сережки, моносережки</option>
+                                <option>Прикраса на талію</option>
+                                <option>Камінь окремо</option>
+                                <option>Стікерпаки з кристалами</option>
+                                <option>Лула</option>
+                                <option>Брелок</option>
+                                <option>Маятник</option>
+                                <option>Інше</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Що вас турбує?</label>
+                            <textarea id="concerns" placeholder="Розкажіть, що вас турбує або хвилює в житті. Це допоможе підібрати найкращі камені для вас..." class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent resize-none" rows="3"></textarea>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Бажані властивості (оберіть потрібні):</label>
+                            <div class="grid grid-cols-2 gap-3">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="property-checkbox mr-2" value="Впевненість"> Впевненість
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="property-checkbox mr-2" value="Гроші"> Гроші
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="property-checkbox mr-2" value="Кохання"> Кохання
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="property-checkbox mr-2" value="Захист"> Захист
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="property-checkbox mr-2" value="Заземлення"> Заземлення
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="property-checkbox mr-2" value="Творчість"> Творчість
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="property-checkbox mr-2" value="Спокій"> Спокій
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="property-checkbox mr-2" value="Інтуїція"> Інтуїція
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="property-checkbox mr-2" value="Зцілення"> Зцілення
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="property-checkbox mr-2" value="Мудрість"> Мудрість
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Бажані камені</label>
+                            <textarea id="desiredStones" placeholder="Опишіть, які камені ви хочете використати..." class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent resize-none" rows="3"></textarea>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Додаткові побажання</label>
+                            <textarea id="additionalWishes" placeholder="Розкажіть про ваші побажання щодо дизайну, розміру тощо..." class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent resize-none" rows="4"></textarea>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button type="submit" class="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-8 py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition-all font-semibold">Створити замовлення</button>
+                        </div>
+                    </form>
+
+                    <!-- Stone Details Modal -->
+                    <div id="stoneModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+                        <div class="bg-white p-6 rounded-lg max-w-lg w-full mx-4">
+                            <div class="text-center mb-4">
+                                <div id="stoneEmoji" class="text-6xl mb-2">💎</div>
+                                <h4 id="stoneName" class="text-2xl font-bold text-purple-800 mb-2">Назва каменя</h4>
+                                <p id="stoneChakra" class="text-purple-600 font-medium">Чакра</p>
+                            </div>
+                            <div class="space-y-4">
+                                <div>
+                                    <h5 class="font-semibold text-gray-800 mb-2">✨ Властивості:</h5>
+                                    <p id="stoneProperties" class="text-gray-600"></p>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-gray-800 mb-2">📖 Опис:</h5>
+                                    <p id="stoneDescription" class="text-gray-600"></p>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-gray-800 mb-2">🌍 Елемент:</h5>
+                                    <p id="stoneElement" class="text-gray-600"></p>
+                                </div>
+                            </div>
+                            <div class="flex space-x-3 mt-6">
+                                <button onclick="orderStone()" class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition-colors flex-1">
+                                    Замовити з цим каменем
+                                </button>
+                                <button onclick="closeStoneModal()" class="bg-gray-500 text-white px-4 py-2 rounded-lg hover:bg-gray-600 transition-colors">
+                                    Закрити
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Order Summary Modal -->
+                    <div id="orderModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+                        <div class="bg-white p-6 rounded-lg max-w-lg w-full mx-4">
+                            <div class="text-center mb-4">
+                                <div class="text-4xl mb-2">✨</div>
+                                <h4 class="text-xl font-semibold text-purple-800">Ваше замовлення готове!</h4>
+                                <p class="text-gray-600 text-sm">Скопіюйте текст та надішліть в Instagram</p>
+                            </div>
+                            <div id="orderSummary" class="bg-gradient-to-br from-purple-50 to-pink-50 p-4 rounded-lg mb-4 text-sm border-2 border-purple-200 max-h-60 overflow-y-auto"></div>
+                            <div class="flex space-x-3">
+                                <button onclick="copyOrder()" class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition-colors flex-1 flex items-center justify-center">
+                                    <span class="mr-2">📋</span>
+                                    Копіювати
+                                </button>
+                                <button onclick="sendToInstagram()" class="bg-gradient-to-r from-pink-500 to-purple-500 text-white px-4 py-2 rounded-lg hover:from-pink-600 hover:to-purple-600 transition-colors flex-1 flex items-center justify-center">
+                                    <span class="mr-2">📱</span>
+                                    Надіслати в Instagram
+                                </button>
+                            </div>
+                            <button onclick="closeModal()" class="w-full mt-3 bg-gray-500 text-white px-4 py-2 rounded-lg hover:bg-gray-600 transition-colors">
+                                Закрити
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 text-center">
+                        <p class="text-gray-600 mb-4">Або зв'яжіться зі мною напряму:</p>
+                        <div class="space-y-3">
+                            <a href="https://www.instagram.com/nature.whisperr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-purple-600 hover:text-purple-800 font-semibold">
+                                <span class="mr-2">📱</span>
+                                @nature.whisperr - прикраси
+                            </a>
+                            <br>
+                            <a href="https://www.instagram.com/anastas1.ja" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-pink-600 hover:text-pink-800 font-semibold">
+                                <span class="mr-2">👩‍🎨</span>
+                                @anastas1.ja - особиста сторінка
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Crystal Facts Section -->
+    <section class="py-16 bg-gradient-to-br from-indigo-50 to-purple-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Цікаві факти про кристали</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center stone-card">
+                    <div class="text-4xl mb-4">🌍</div>
+                    <h3 class="font-semibold mb-2">4.6 мільярдів років</h3>
+                    <p class="text-gray-600 text-sm">Вік найстаріших кристалів на Землі</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center stone-card">
+                    <div class="text-4xl mb-4">⚡</div>
+                    <h3 class="font-semibold mb-2">П'єзоелектрика</h3>
+                    <p class="text-gray-600 text-sm">Кварц генерує електрику під тиском</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center stone-card">
+                    <div class="text-4xl mb-4">🔬</div>
+                    <h3 class="font-semibold mb-2">Унікальна структура</h3>
+                    <p class="text-gray-600 text-sm">Кожен кристал має свою частоту вібрацій</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center stone-card">
+                    <div class="text-4xl mb-4">🌙</div>
+                    <h3 class="font-semibold mb-2">Місячні цикли</h3>
+                    <p class="text-gray-600 text-sm">Камені очищають енергію під повним місяцем</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stone Selection Test -->
+    <section id="chakra-test" class="py-16 bg-gradient-to-br from-indigo-50 to-purple-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">🔮 Який камінь вам підходить?</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <p class="text-center text-gray-600 mb-8">Пройдіть тест і дізнайтеся, який камінь найкраще підходить саме вам!</p>
+                    
+                    <div id="stone-test" class="space-y-6">
+                        <!-- Questions will be generated by JavaScript -->
+                    </div>
+                    
+                    <div class="text-center mt-8">
+                        <button onclick="calculateStoneMatch()" id="test-button" class="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-8 py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition-all font-semibold">
+                            Дізнатися мій камінь ✨
+                        </button>
+                    </div>
+                    
+                    <div id="stone-results" class="hidden mt-8 p-6 bg-gradient-to-br from-purple-50 to-pink-50 rounded-lg">
+                        <h3 class="text-xl font-bold text-center mb-6">Ваш ідеальний камінь:</h3>
+                        <div id="stone-match-result" class="text-center mb-6">
+                            <!-- Main result will be shown here -->
+                        </div>
+                        <div id="additional-stones" class="space-y-4">
+                            <!-- Additional recommendations will be shown here -->
+                        </div>
+                        <div class="text-center mt-6 space-y-3">
+                            <button onclick="orderRecommendedStone()" class="bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-700 transition-colors mr-3">
+                                Замовити цей камінь
+                            </button>
+                            <button onclick="retakeTest()" class="bg-gray-500 text-white px-6 py-3 rounded-lg hover:bg-gray-600 transition-colors">
+                                Пройти тест знову
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chakra Balance Test -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">🧘‍♀️ Тест балансу чакр</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-lg shadow-lg">
+                    <p class="text-center text-gray-600 mb-8">Дайте відповіді на запитання, щоб дізнатися, які чакри потребують уваги</p>
+                    
+                    <div id="chakra-test-questions" class="space-y-6">
+                        <!-- Questions will be generated by JavaScript -->
+                    </div>
+                    
+                    <div class="text-center mt-8">
+                        <button onclick="calculateChakraBalance()" id="chakra-test-button" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-8 py-3 rounded-lg hover:from-indigo-700 hover:to-purple-700 transition-all font-semibold">
+                            Дізнатися результат чакр
+                        </button>
+                    </div>
+                    
+                    <div id="chakra-results" class="hidden mt-8 p-6 bg-white rounded-lg border-2 border-purple-200">
+                        <h3 class="text-xl font-bold text-center mb-6">Ваші результати:</h3>
+                        <div id="chakra-recommendations" class="space-y-4">
+                            <!-- Results will be shown here -->
+                        </div>
+                        <div class="text-center mt-6">
+                            <button onclick="orderChakraStones()" class="bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-700 transition-colors mr-3">
+                                Замовити рекомендовані камені
+                            </button>
+                            <button onclick="retakeChakraTest()" class="bg-gray-500 text-white px-6 py-3 rounded-lg hover:bg-gray-600 transition-colors">
+                                Пройти тест знову
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stone Compatibility Checker -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">🔮 Сумісність каменів</h2>
+            <div class="max-w-2xl mx-auto">
+                <div class="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-lg shadow-lg">
+                    <p class="text-center text-gray-600 mb-6">Перевірте, які камені найкраще поєднуються між собою</p>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Перший камінь:</label>
+                            <select id="stone1" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
+                                <option value="">Оберіть камінь</option>
+                                <option value="amethyst">Аметист</option>
+                                <option value="rose-quartz">Рожевий кварц</option>
+                                <option value="citrine">Цитрин</option>
+                                <option value="black-tourmaline">Чорний турмалін</option>
+                                <option value="clear-quartz">Гірський кришталь</option>
+                                <option value="lapis-lazuli">Лазурит</option>
+                                <option value="green-aventurine">Зелений авантюрин</option>
+                                <option value="tigers-eye">Тигрове око</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Другий камінь:</label>
+                            <select id="stone2" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
+                                <option value="">Оберіть камінь</option>
+                                <option value="amethyst">Аметист</option>
+                                <option value="rose-quartz">Рожевий кварц</option>
+                                <option value="citrine">Цитрин</option>
+                                <option value="black-tourmaline">Чорний турмалін</option>
+                                <option value="clear-quartz">Гірський кришталь</option>
+                                <option value="lapis-lazuli">Лазурит</option>
+                                <option value="green-aventurine">Зелений авантюрин</option>
+                                <option value="tigers-eye">Тигрове око</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center mb-6">
+                        <button onclick="checkCompatibility()" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors">
+                            Перевірити сумісність
+                        </button>
+                    </div>
+                    
+                    <div id="compatibility-result" class="hidden p-4 rounded-lg text-center">
+                        <!-- Compatibility result will be shown here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Stone Recommendation -->
+    <section class="py-16 bg-gradient-to-br from-yellow-50 to-orange-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">🌅 Камінь дня</h2>
+            <div class="max-w-lg mx-auto">
+                <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                    <div id="daily-stone-emoji" class="text-6xl mb-4">💎</div>
+                    <h3 id="daily-stone-name" class="text-2xl font-bold text-purple-800 mb-4">Завантаження...</h3>
+                    <p id="daily-stone-message" class="text-gray-600 mb-6">Отримайте рекомендацію каменя на сьогодні</p>
+                    <div class="space-y-3">
+                        <button onclick="getDailyStone()" class="w-full bg-gradient-to-r from-yellow-500 to-orange-500 text-white px-6 py-3 rounded-lg hover:from-yellow-600 hover:to-orange-600 transition-all">
+                            Отримати камінь дня
+                        </button>
+                        <button onclick="orderDailyStone()" id="order-daily-stone" class="hidden w-full bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-700 transition-colors">
+                            Замовити цей камінь
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Crystal Care Guide -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Як доглядати за каменями</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl">💧</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Очищення водою</h3>
+                    <p class="text-gray-600">Промийте камені під проточною водою, уявляючи, як змивається вся негативна енергія. Не всі камені можна мочити!</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl">🌙</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Зарядка місяцем</h3>
+                    <p class="text-gray-600">Залиште камені на підвіконні під повним місяцем на всю ніч. Місячне світло відновить їх енергетичний потенціал.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-orange-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl">☀️</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Енергія сонця</h3>
+                    <p class="text-gray-600">Деякі камені люблять сонячне світло. Поставте їх на сонце на кілька годин, але обережно - деякі можуть вицвісти.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Energy Services Section -->
+    <section class="py-16 bg-gradient-to-br from-purple-50 to-pink-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">🔮 Енергетичні послуги</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Chakra Analysis -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <div class="text-center mb-6">
+                            <div class="w-20 h-20 bg-gradient-to-br from-purple-400 to-pink-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-white text-3xl">🧘‍♀️</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-purple-800 mb-2">Розбір чакр</h3>
+                            <p class="text-purple-600">Діагностика енергетичних центрів</p>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <span class="text-purple-500 mr-3">✨</span>
+                                <p class="text-gray-700">Визначення заблокованих чакр</p>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-purple-500 mr-3">🔍</span>
+                                <p class="text-gray-700">Аналіз енергетичного стану</p>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-purple-500 mr-3">💎</span>
+                                <p class="text-gray-700">Підбір каменів для гармонізації</p>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-purple-500 mr-3">📋</span>
+                                <p class="text-gray-700">Детальний звіт з рекомендаціями</p>
+                            </div>
+                        </div>
+                        <div class="text-center mt-6">
+                            <button onclick="orderEnergyService('chakra')" class="bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-700 transition-colors">
+                                Замовити розбір чакр
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Aura Analysis -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <div class="text-center mb-6">
+                            <div class="w-20 h-20 bg-gradient-to-br from-blue-400 to-purple-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-white text-3xl">🌈</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-blue-800 mb-2">Розбір аури</h3>
+                            <p class="text-blue-600">Аналіз енергетичного поля</p>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <span class="text-blue-500 mr-3">🎨</span>
+                                <p class="text-gray-700">Визначення кольорів аури</p>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-blue-500 mr-3">💫</span>
+                                <p class="text-gray-700">Інтерпретація енергетичних шарів</p>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-blue-500 mr-3">🔮</span>
+                                <p class="text-gray-700">Виявлення енергетичних блоків</p>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-blue-500 mr-3">🌟</span>
+                                <p class="text-gray-700">Поради для очищення аури</p>
+                            </div>
+                        </div>
+                        <div class="text-center mt-6">
+                            <button onclick="orderEnergyService('aura')" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors">
+                                Замовити розбір аури
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Energy Diagnostics -->
+                <div class="mt-8 bg-white p-8 rounded-lg shadow-lg">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 bg-gradient-to-br from-green-400 to-teal-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-white text-3xl">⚡</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-green-800 mb-2">Енергетична діагностика</h3>
+                        <p class="text-green-600">Комплексний аналіз енергетичного стану</p>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-3 gap-6 mb-6">
+                        <div class="text-center p-4 bg-green-50 rounded-lg">
+                            <div class="text-2xl mb-2">🔍</div>
+                            <h4 class="font-semibold text-green-800 mb-2">Діагностика проблем</h4>
+                            <p class="text-sm text-green-700">Виявлення енергетичних дисбалансів та блоків</p>
+                        </div>
+                        <div class="text-center p-4 bg-teal-50 rounded-lg">
+                            <div class="text-2xl mb-2">💎</div>
+                            <h4 class="font-semibold text-teal-800 mb-2">Підбір каменів</h4>
+                            <p class="text-sm text-teal-700">Персональні рекомендації для гармонізації</p>
+                        </div>
+                        <div class="text-center p-4 bg-blue-50 rounded-lg">
+                            <div class="text-2xl mb-2">📈</div>
+                            <h4 class="font-semibold text-blue-800 mb-2">План відновлення</h4>
+                            <p class="text-sm text-blue-700">Покрокові рекомендації для балансу</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-r from-green-50 to-teal-50 p-6 rounded-lg mb-6">
+                        <h4 class="font-semibold text-green-800 mb-3">Що включає діагностика:</h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="space-y-2">
+                                <div class="flex items-center">
+                                    <span class="text-green-500 mr-2">✓</span>
+                                    <span class="text-green-700">Аналіз енергетичних центрів</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="text-green-500 mr-2">✓</span>
+                                    <span class="text-green-700">Визначення слабких місць</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="text-green-500 mr-2">✓</span>
+                                    <span class="text-green-700">Оцінка загального енергетичного стану</span>
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <div class="flex items-center">
+                                    <span class="text-teal-500 mr-2">✓</span>
+                                    <span class="text-teal-700">Персональні рекомендації каменів</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="text-teal-500 mr-2">✓</span>
+                                    <span class="text-teal-700">Поради з енергетичного очищення</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="text-teal-500 mr-2">✓</span>
+                                    <span class="text-teal-700">План роботи з енергією</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center">
+                        <button onclick="orderEnergyService('diagnostics')" class="bg-gradient-to-r from-green-600 to-teal-600 text-white px-8 py-3 rounded-lg hover:from-green-700 hover:to-teal-700 transition-all">
+                            Замовити енергетичну діагностику
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mt-8 text-center bg-white p-6 rounded-lg shadow-lg">
+                    <h4 class="text-xl font-semibold text-purple-800 mb-4">💫 Комплексний підхід</h4>
+                    <p class="text-gray-700 mb-4">
+                        Поєднуючи діагностику енергетичного стану з підбором натуральних каменів, 
+                        я допомагаю створити гармонію між вашою енергією та прикрасами.
+                    </p>
+                    <div class="flex justify-center space-x-4">
+                        <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">🔮 Інтуїтивний підхід</span>
+                        <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full text-sm">💎 Персональний підбір</span>
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">✨ Енергетична гармонія</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meditation Guide Section -->
+    <section class="py-16 bg-gradient-to-br from-purple-100 to-pink-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Медитація з каменями</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="text-xl font-semibold mb-4 text-purple-800">🧘‍♀️ Як медитувати з каменями</h3>
+                            <ol class="space-y-3 text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="bg-purple-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm mr-3 mt-0.5">1</span>
+                                    Оберіть камінь, який резонує з вашою метою
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="bg-purple-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm mr-3 mt-0.5">2</span>
+                                    Тримайте камінь у руках або покладіть на відповідну чакру
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="bg-purple-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm mr-3 mt-0.5">3</span>
+                                    Закрийте очі та зосередьтеся на диханні
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="bg-purple-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm mr-3 mt-0.5">4</span>
+                                    Відчуйте енергію каменя та дозвольте їй поєднатися з вашою
+                                </li>
+                            </ol>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-4 text-pink-800">✨ Найкращі камені для медитації</h3>
+                            <div class="space-y-3">
+                                <div class="flex items-center p-3 bg-purple-50 rounded-lg">
+                                    <div class="w-4 h-4 bg-purple-600 rounded-full mr-3"></div>
+                                    <span class="font-medium">Аметист</span> - спокій та духовність
+                                </div>
+                                <div class="flex items-center p-3 bg-blue-50 rounded-lg">
+                                    <div class="w-4 h-4 bg-blue-600 rounded-full mr-3"></div>
+                                    <span class="font-medium">Лазурит</span> - мудрість та інтуїція
+                                </div>
+                                <div class="flex items-center p-3 bg-white rounded-lg border">
+                                    <div class="w-4 h-4 bg-gray-200 border rounded-full mr-3"></div>
+                                    <span class="font-medium">Гірський кришталь</span> - ясність думок
+                                </div>
+                                <div class="flex items-center p-3 bg-green-50 rounded-lg">
+                                    <div class="w-4 h-4 bg-green-600 rounded-full mr-3"></div>
+                                    <span class="font-medium">Зелений авантюрин</span> - гармонія серця
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-2xl font-bold mb-4">🌿 Nature Whisper</h3>
+            <p class="mb-4">Прикраси з натуральних каменів, створені з любов'ю</p>
+            <div class="flex justify-center space-x-6">
+                <a href="#availability" class="hover:text-purple-200 transition-colors">Наявність</a>
+                <a href="#individual" class="hover:text-purple-200 transition-colors">Індивідуальні замовлення</a>
+                <a href="https://www.instagram.com/nature.whisperr" target="_blank" rel="noopener noreferrer" class="hover:text-purple-200 transition-colors">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Stone details data
+        const stoneDetails = {
+            'hematite': {
+                name: 'Гематит',
+                properties: 'Заземлення, стабільність, захист',
+                description: 'Потужний камінь заземлення, який допомагає зосередитися та знайти внутрішню силу. Підтримує стабільність та впевненість у собі.',
+                chakra: 'Коренева чакра',
+                element: 'Земля',
+                emoji: '🔴'
+            },
+            'black-tourmaline': {
+                name: 'Чорний турмалін',
+                properties: 'Захист, очищення, заземлення',
+                description: 'Один з найпотужніших захисних каменів. Відводить негативну енергію та створює енергетичний щит навколо власника.',
+                chakra: 'Коренева чакра',
+                element: 'Земля',
+                emoji: '⚫'
+            },
+            'red-jasper': {
+                name: 'Червона яшма',
+                properties: 'Сила, витривалість, мужність',
+                description: 'Камінь фізичної сили та витривалості. Надає мужності та допомагає долати перешкоди на життєвому шляху.',
+                chakra: 'Коренева чакра',
+                element: 'Вогонь',
+                emoji: '🔴'
+            },
+            'obsidian': {
+                name: 'Обсидіан',
+                properties: 'Захист, правда, очищення',
+                description: 'Вулканічне скло, яке допомагає побачити правду та звільнитися від ілюзій. Потужний захисний та очищувальний камінь.',
+                chakra: 'Коренева чакра',
+                element: 'Вогонь, Земля',
+                emoji: '⚫'
+            },
+            'carnelian': {
+                name: 'Карнеліан',
+                properties: 'Творчість, пристрасть, мотивація',
+                description: 'Камінь творчості та життєвої сили. Стимулює мотивацію, допомагає подолати страхи та сумніви.',
+                chakra: 'Сакральна чакра',
+                element: 'Вогонь',
+                emoji: '🟠'
+            },
+            'orange-calcite': {
+                name: 'Помаранчевий кальцит',
+                properties: 'Радість, енергія, оптимізм',
+                description: 'Приносить радість та позитивну енергію. Допомагає подолати депресію та апатію.',
+                chakra: 'Сакральна чакра',
+                element: 'Вогонь',
+                emoji: '🟠'
+            },
+            'tigers-eye': {
+                name: 'Тигрове око',
+                properties: 'Впевненість, баланс, захист',
+                description: 'Камінь впевненості та внутрішньої сили. Допомагає приймати правильні рішення та захищає від негативу.',
+                chakra: 'Сакральна чакра',
+                element: 'Земля, Вогонь',
+                emoji: '🟤'
+            },
+            'sunstone': {
+                name: 'Сонячний камінь',
+                properties: 'Оптимізм, лідерство, радість',
+                description: 'Приносить світло та радість у життя. Розвиває лідерські якості та впевненість у собі.',
+                chakra: 'Сакральна чакра',
+                element: 'Вогонь',
+                emoji: '🟡'
+            },
+            'citrine': {
+                name: 'Цитрин',
+                properties: 'Достаток, впевненість, успіх',
+                description: 'Камінь достатку та успіху. Приносить фінансову стабільність та допомагає досягати цілей.',
+                chakra: 'Сонячне сплетіння',
+                element: 'Вогонь',
+                emoji: '🟡'
+            },
+            'yellow-topaz': {
+                name: 'Жовтий топаз',
+                properties: 'Ясність, сила волі, мудрість',
+                description: 'Підсилює ментальну ясність та силу волі. Допомагає приймати мудрі рішення.',
+                chakra: 'Сонячне сплетіння',
+                element: 'Вогонь',
+                emoji: '🟡'
+            },
+            'rose-quartz': {
+                name: 'Рожевий кварц',
+                properties: 'Любов, співчуття, зцілення серця',
+                description: 'Камінь безумовної любові. Зцілює емоційні рани та відкриває серце для любові.',
+                chakra: 'Серцева чакра',
+                element: 'Вода',
+                emoji: '💖'
+            },
+            'green-aventurine': {
+                name: 'Зелений авантюрин',
+                properties: 'Удача, процвітання, гармонія',
+                description: 'Приносить удачу та процвітання. Заспокоює нерви та приносить емоційну рівновагу.',
+                chakra: 'Серцева чакра',
+                element: 'Земля',
+                emoji: '💚'
+            },
+            'malachite': {
+                name: 'Малахіт',
+                properties: 'Трансформація, захист, зцілення',
+                description: 'Потужний камінь трансформації. Допомагає звільнитися від старих патернів та захищає від негативу.',
+                chakra: 'Серцева чакра',
+                element: 'Земля',
+                emoji: '💚'
+            },
+            'rhodonite': {
+                name: 'Родоніт',
+                properties: 'Зцілення серця, прощення, співчуття',
+                description: 'Зцілює емоційні травми та допомагає пробачити. Розвиває співчуття та розуміння.',
+                chakra: 'Серцева чакра',
+                element: 'Вода',
+                emoji: '💗'
+            },
+            'blue-calcite': {
+                name: 'Блакитний кальцит',
+                properties: 'Спокій, комунікація, ясність',
+                description: 'Заспокоює розум та покращує комунікацію. Допомагає висловлювати думки ясно та спокійно.',
+                chakra: 'Горлова чакра',
+                element: 'Вода',
+                emoji: '💙'
+            },
+            'sodalite': {
+                name: 'Содаліт',
+                properties: 'Логіка, правда, інтуїція',
+                description: 'Поєднує логіку з інтуїцією. Допомагає знайти правду та приймати раціональні рішення.',
+                chakra: 'Горлова чакра',
+                element: 'Вода',
+                emoji: '💙'
+            },
+            'aquamarine': {
+                name: 'Аквамарин',
+                properties: 'Ясність, мужність, спокій',
+                description: 'Приносить ясність думок та емоційний спокій. Надає мужності для подолання страхів.',
+                chakra: 'Горлова чакра',
+                element: 'Вода',
+                emoji: '💎'
+            },
+            'amethyst': {
+                name: 'Аметист',
+                properties: 'Інтуїція, духовність, спокій',
+                description: 'Розвиває інтуїцію та духовні здібності. Заспокоює розум та допомагає в медитації.',
+                chakra: 'Третє око',
+                element: 'Повітря',
+                emoji: '💜'
+            },
+            'lapis-lazuli': {
+                name: 'Лазурит',
+                properties: 'Мудрість, правда, внутрішнє бачення',
+                description: 'Камінь мудрості та правди. Розвиває внутрішнє бачення та допомагає пізнати себе.',
+                chakra: 'Третє око',
+                element: 'Повітря',
+                emoji: '💙'
+            },
+            'fluorite': {
+                name: 'Флюорит',
+                properties: 'Концентрація, ясність, навчання',
+                description: 'Покращує концентрацію та ментальну ясність. Допомагає в навчанні та засвоєнні інформації.',
+                chakra: 'Третє око',
+                element: 'Повітря',
+                emoji: '💜'
+            },
+            'clear-quartz': {
+                name: 'Гірський кришталь',
+                properties: 'Чистота, ясність, підсилення',
+                description: 'Універсальний цілющий камінь. Очищує енергію та підсилює властивості інших каменів.',
+                chakra: 'Коронна чакра',
+                element: 'Повітря',
+                emoji: '💎'
+            },
+            'charoite': {
+                name: 'Чароїт',
+                properties: 'Трансформація, мудрість, духовність',
+                description: 'Рідкісний камінь духовної трансформації. Допомагає подолати страхи та розвиває мудрість.',
+                chakra: 'Коронна чакра',
+                element: 'Повітря',
+                emoji: '💜'
+            },
+            'red-agate': {
+                name: 'Червоний агат',
+                properties: 'Сила, стабільність, мужність',
+                description: 'Потужний камінь фізичної сили та стабільності. Надає мужності та допомагає зберігати рівновагу в складних ситуаціях.',
+                chakra: 'Коренева чакра',
+                element: 'Земля',
+                emoji: '🔴'
+            },
+            'smoky-quartz': {
+                name: 'Раухтопаз',
+                properties: 'Заземлення, очищення, захист',
+                description: 'Димчастий кварц, який допомагає заземлитися та очистити негативну енергію. Створює захисне поле навколо власника.',
+                chakra: 'Коренева чакра',
+                element: 'Земля',
+                emoji: '🖤'
+            },
+            'carnelian-agate': {
+                name: 'Сердолік',
+                properties: 'Творчість, життєва сила, мотивація',
+                description: 'Камінь творчості та життєвої енергії. Стимулює мотивацію, підвищує впевненість у собі та допомагає реалізувати творчі ідеї.',
+                chakra: 'Сакральна чакра',
+                element: 'Вогонь',
+                emoji: '🟠'
+            },
+            'moonstone': {
+                name: 'Місячний камінь',
+                properties: 'Інтуїція, жіноча енергія, духовність',
+                description: 'Священний камінь місячної енергії та божественної жіночності. Підсилює інтуїцію, допомагає в духовних практиках та з\'єднує з космічними енергіями.',
+                chakra: 'Коронна чакра',
+                element: 'Вода',
+                emoji: '🌙'
+            },
+            'jade': {
+                name: 'Нефрит',
+                properties: 'Гармонія, мудрість, удача',
+                description: 'Священний камінь мудрості та гармонії. Приносить удачу, сприяє духовному зростанню та емоційному балансу.',
+                chakra: 'Серцева чакра',
+                element: 'Земля',
+                emoji: '💚'
+            },
+            'serpentine': {
+                name: 'Змієвик',
+                properties: 'Зцілення, відновлення, очищення',
+                description: 'Потужний цілющий камінь, який допомагає відновити енергію та очистити чакри. Сприяє фізичному та емоційному зціленню.',
+                chakra: 'Серцева чакра',
+                element: 'Земля',
+                emoji: '🐍'
+            },
+            'amazonite': {
+                name: 'Амазоніт',
+                properties: 'Спокій, баланс, правда',
+                description: 'Камінь спокою та емоційного балансу. Допомагає знайти внутрішню правду та гармонію між розумом і серцем.',
+                chakra: 'Серцева чакра',
+                element: 'Вода',
+                emoji: '💙'
+            },
+            'blue-quartz': {
+                name: 'Блакитний кварц',
+                properties: 'Спокій, медитація, ясність',
+                description: 'Заспокійливий камінь, який допомагає в медитації та приносить ментальну ясність. Зменшує стрес та тривогу.',
+                chakra: 'Горлова чакра',
+                element: 'Вода',
+                emoji: '💙'
+            },
+            'chalcedony': {
+                name: 'Халцедон',
+                properties: 'Комунікація, гармонія, доброта',
+                description: 'Камінь м\'якої комунікації та доброти. Покращує здатність до спілкування та приносить гармонію у стосунки.',
+                chakra: 'Горлова чакра',
+                element: 'Вода',
+                emoji: '🤍'
+            },
+            'angelite': {
+                name: 'Ангеліт',
+                properties: 'Ангельський зв\'язок, спокій, співчуття',
+                description: 'Камінь ангельського зв\'язку та божественного спокою. Допомагає встановити контакт з вищими силами та розвиває співчуття.',
+                chakra: 'Горлова чакра',
+                element: 'Повітря',
+                emoji: '👼'
+            },
+            'apatite': {
+                name: 'Апатит',
+                properties: 'Ясність, мотивація, навчання',
+                description: 'Камінь ментальної ясності та мотивації. Покращує здатність до навчання та допомагає досягати поставлених цілей.',
+                chakra: 'Горлова чакра',
+                element: 'Повітря',
+                emoji: '💎'
+            },
+            'iolite': {
+                name: 'Іоліт',
+                properties: 'Бачення, напрямок, інтуїція',
+                description: 'Камінь внутрішнього бачення та духовного напрямку. Допомагає знайти свій шлях та розвиває інтуїцію.',
+                chakra: 'Третє око',
+                element: 'Повітря',
+                emoji: '🔮'
+            },
+            'labradorite': {
+                name: 'Лабрадорит',
+                properties: 'Магія, трансформація, захист',
+                description: 'Містичний камінь магії та трансформації. Захищає ауру, підсилює психічні здібності та допомагає в духовних практиках.',
+                chakra: 'Третє око',
+                element: 'Повітря',
+                emoji: '✨'
+            },
+            'ammonite': {
+                name: 'Амоніт',
+                properties: 'Древня мудрість, еволюція, стабільність',
+                description: 'Скам\'янілий молюск, що несе древню мудрість океанів. Допомагає в духовній еволюції та приносить стабільність.',
+                chakra: 'Третє око',
+                element: 'Вода',
+                emoji: '🐚'
+            },
+            'moldavite': {
+                name: 'Молдавіт',
+                properties: 'Трансформація, космічна енергія, духовне пробудження',
+                description: 'Рідкісний тектит космічного походження. Потужний камінь трансформації, який прискорює духовну еволюцію та відкриває космічну свідомість.',
+                chakra: 'Коронна чакра',
+                element: 'Повітря',
+                emoji: '💚'
+            },
+            'phenacite': {
+                name: 'Фенакіт',
+                properties: 'Духовне пробудження, ясність, вища свідомість',
+                description: 'Один з найпотужніших каменів для духовного пробудження. Активує вищі чакри та допомагає досягти стану просвітлення.',
+                chakra: 'Коронна чакра',
+                element: 'Повітря',
+                emoji: '💎'
+            },
+            'garnet': {
+                name: 'Гранат',
+                properties: 'Пристрасть, енергія, мужність',
+                description: 'Камінь пристрасті та життєвої енергії. Підсилює фізичну силу, мужність та допомагає досягати цілей з рішучістю.',
+                chakra: 'Коренева чакра',
+                element: 'Вогонь',
+                emoji: '🔴'
+            },
+            'bloodstone': {
+                name: 'Кровавик',
+                properties: 'Мужність, життєва сила, захист',
+                description: 'Потужний камінь життєвої сили та мужності. Зміцнює фізичне здоров\'я, надає сили в складних ситуаціях та захищає від негативу.',
+                chakra: 'Коренева чакра',
+                element: 'Земля',
+                emoji: '🟢'
+            },
+            'pyrite': {
+                name: 'Піріт',
+                properties: 'Достаток, впевненість, захист',
+                description: 'Камінь достатку та фінансового успіху. Підсилює впевненість у собі, допомагає в бізнесі та захищає від енергетичних атак.',
+                chakra: 'Сонячне сплетіння',
+                element: 'Вогонь',
+                emoji: '🟡'
+            },
+            'amber': {
+                name: 'Бурштин',
+                properties: 'Очищення, життєва сила, захист',
+                description: 'Скам\'яніла смола, що несе енергію древніх лісів. Очищує ауру, підсилює життєву силу та захищає від негативних впливів.',
+                chakra: 'Сонячне сплетіння',
+                element: 'Повітря',
+                emoji: '🟠'
+            },
+            'sapphire': {
+                name: 'Сапфір',
+                properties: 'Мудрість, духовність, ясність',
+                description: 'Королівський камінь мудрості та духовності. Розвиває інтуїцію, приносить ментальну ясність та допомагає в медитації.',
+                chakra: 'Третє око',
+                element: 'Повітря',
+                emoji: '💙'
+            },
+            'azurite': {
+                name: 'Азурит',
+                properties: 'Психічні здібності, інтуїція, внутрішнє бачення',
+                description: 'Містичний камінь психічних здібностей. Розвиває ясновидіння, підсилює інтуїцію та допомагає отримувати інсайти з вищих планів.',
+                chakra: 'Третє око',
+                element: 'Повітря',
+                emoji: '🔵'
+            }
+        };
+
+        let currentStone = null;
+
+        function showStones(type) {
+            const stoneListsContainer = document.getElementById('stone-lists');
+            const allLists = document.querySelectorAll('.stone-list');
+            const targetList = document.getElementById(type + '-stones');
+            
+            // Hide all lists first
+            allLists.forEach(list => list.classList.add('hidden'));
+            
+            // Show the container and target list
+            stoneListsContainer.classList.remove('hidden');
+            targetList.classList.remove('hidden');
+        }
+
+        function showStoneDetails(stoneId) {
+            const stone = stoneDetails[stoneId];
+            if (stone) {
+                currentStone = stone;
+                
+                // Update modal content
+                document.getElementById('stoneEmoji').textContent = stone.emoji;
+                document.getElementById('stoneName').textContent = stone.name;
+                document.getElementById('stoneChakra').textContent = stone.chakra;
+                document.getElementById('stoneProperties').textContent = stone.properties;
+                document.getElementById('stoneDescription').textContent = stone.description;
+                document.getElementById('stoneElement').textContent = stone.element;
+                
+                // Show modal
+                document.getElementById('stoneModal').classList.remove('hidden');
+            }
+        }
+
+        function closeStoneModal() {
+            document.getElementById('stoneModal').classList.add('hidden');
+            currentStone = null;
+        }
+
+        function orderStone() {
+            if (currentStone) {
+                // Close stone modal
+                closeStoneModal();
+                
+                // Scroll to order section and pre-fill stone info
+                scrollToSection('individual');
+                
+                // Pre-fill the desired stones field
+                setTimeout(() => {
+                    const desiredStonesField = document.getElementById('desiredStones');
+                    if (desiredStonesField) {
+                        desiredStonesField.value = `${currentStone.name} - ${currentStone.properties}`;
+                        desiredStonesField.focus();
+                    }
+                }, 500);
+            }
+        }
+
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        function handlePhotoUpload(input, previewId) {
+            const file = input.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const preview = document.getElementById(previewId);
+                    const img = preview.querySelector('img');
+                    img.src = e.target.result;
+                    preview.classList.remove('hidden');
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        let orderText = '';
+        let currentDailyStone = null;
+
+        // Stone selection test questions
+        const stoneTestQuestions = [
+            { 
+                question: "Що вас найбільше турбує зараз?", 
+                answers: [
+                    { text: "Стрес та тривога", stones: ["amethyst", "rose-quartz", "blue-calcite"] },
+                    { text: "Нестача впевненості", stones: ["tigers-eye", "citrine", "carnelian"] },
+                    { text: "Проблеми в стосунках", stones: ["rose-quartz", "rhodonite", "green-aventurine"] },
+                    { text: "Фінансові труднощі", stones: ["citrine", "green-aventurine", "tigers-eye"] }
+                ]
+            },
+            { 
+                question: "Який колір вам найбільше подобається?", 
+                answers: [
+                    { text: "Фіолетовий", stones: ["amethyst", "charoite", "fluorite"] },
+                    { text: "Рожевий", stones: ["rose-quartz", "rhodonite"] },
+                    { text: "Зелений", stones: ["green-aventurine", "malachite"] },
+                    { text: "Жовтий/Золотий", stones: ["citrine", "tigers-eye", "yellow-topaz"] },
+                    { text: "Синій", stones: ["lapis-lazuli", "sodalite", "aquamarine"] }
+                ]
+            },
+            { 
+                question: "Коли ви найбільш активні?", 
+                answers: [
+                    { text: "Вранці", stones: ["citrine", "sunstone", "carnelian"] },
+                    { text: "Вдень", stones: ["tigers-eye", "clear-quartz"] },
+                    { text: "Ввечері", stones: ["amethyst", "moonstone"] },
+                    { text: "Вночі", stones: ["obsidian", "black-tourmaline", "hematite"] }
+                ]
+            },
+            { 
+                question: "Що вам найбільше потрібно в житті?", 
+                answers: [
+                    { text: "Спокій та гармонія", stones: ["amethyst", "rose-quartz", "blue-calcite"] },
+                    { text: "Енергія та мотивація", stones: ["carnelian", "citrine", "red-jasper"] },
+                    { text: "Захист від негативу", stones: ["black-tourmaline", "obsidian", "hematite"] },
+                    { text: "Любов та розуміння", stones: ["rose-quartz", "rhodonite", "green-aventurine"] }
+                ]
+            },
+            { 
+                question: "Який елемент вам ближчий?", 
+                answers: [
+                    { text: "Вогонь", stones: ["carnelian", "citrine", "red-jasper"] },
+                    { text: "Вода", stones: ["aquamarine", "blue-calcite", "rose-quartz"] },
+                    { text: "Земля", stones: ["hematite", "tigers-eye", "green-aventurine"] },
+                    { text: "Повітря", stones: ["amethyst", "clear-quartz", "lapis-lazuli"] }
+                ]
+            },
+            { 
+                question: "Як ви зазвичай приймаете рішення?", 
+                answers: [
+                    { text: "Слухаю інтуїцію", stones: ["amethyst", "lapis-lazuli", "fluorite"] },
+                    { text: "Аналізую логічно", stones: ["sodalite", "fluorite", "clear-quartz"] },
+                    { text: "Слухаю серце", stones: ["rose-quartz", "green-aventurine", "rhodonite"] },
+                    { text: "Дію рішуче", stones: ["tigers-eye", "carnelian", "red-jasper"] }
+                ]
+            }
+        ];
+
+        // Chakra test questions
+        const chakraQuestions = [
+            { question: "Чи відчуваєте ви себе заземленим та стабільним?", chakra: "root", reverse: true },
+            { question: "Чи легко вам виражати свою творчість?", chakra: "sacral", reverse: true },
+            { question: "Чи впевнені ви у своїх силах та здібностях?", chakra: "solar", reverse: true },
+            { question: "Чи легко вам відкривати серце для любові?", chakra: "heart", reverse: true },
+            { question: "Чи можете ви легко висловлювати свої думки?", chakra: "throat", reverse: true },
+            { question: "Чи довіряєте ви своїй інтуїції?", chakra: "third-eye", reverse: true },
+            { question: "Чи відчуваєте ви духовний зв'язок зі Всесвітом?", chakra: "crown", reverse: true },
+            { question: "Чи часто ви відчуваєте тривогу або страх?", chakra: "root", reverse: false },
+            { question: "Чи важко вам приймати рішення?", chakra: "solar", reverse: false },
+            { question: "Чи складно вам довіряти іншим людям?", chakra: "heart", reverse: false }
+        ];
+
+        const chakraRecommendations = {
+            "root": { 
+                name: "Коренева чакра", 
+                stones: ["Гематит", "Чорний турмалін", "Червона яшма"], 
+                color: "red",
+                emoji: "🔴"
+            },
+            "sacral": { 
+                name: "Сакральна чакра", 
+                stones: ["Карнеліан", "Тигрове око", "Сонячний камінь"], 
+                color: "orange",
+                emoji: "🟠"
+            },
+            "solar": { 
+                name: "Сонячне сплетіння", 
+                stones: ["Цитрин", "Жовтий топаз", "Жовта яшма"], 
+                color: "yellow",
+                emoji: "🟡"
+            },
+            "heart": { 
+                name: "Серцева чакра", 
+                stones: ["Рожевий кварц", "Зелений авантюрин", "Малахіт"], 
+                color: "green",
+                emoji: "💚"
+            },
+            "throat": { 
+                name: "Горлова чакра", 
+                stones: ["Блакитний кальцит", "Содаліт", "Аквамарин"], 
+                color: "blue",
+                emoji: "💙"
+            },
+            "third-eye": { 
+                name: "Третє око", 
+                stones: ["Аметист", "Лазурит", "Флюорит"], 
+                color: "indigo",
+                emoji: "💜"
+            },
+            "crown": { 
+                name: "Коронна чакра", 
+                stones: ["Гірський кришталь", "Чароїт", "Селеніт"], 
+                color: "purple",
+                emoji: "🤍"
+            }
+        };
+
+        const stoneCompatibility = {
+            "amethyst": ["clear-quartz", "rose-quartz", "lapis-lazuli"],
+            "rose-quartz": ["amethyst", "green-aventurine", "clear-quartz"],
+            "citrine": ["clear-quartz", "tigers-eye", "green-aventurine"],
+            "black-tourmaline": ["clear-quartz", "amethyst", "tigers-eye"],
+            "clear-quartz": ["amethyst", "rose-quartz", "citrine", "black-tourmaline", "lapis-lazuli", "green-aventurine", "tigers-eye"],
+            "lapis-lazuli": ["amethyst", "clear-quartz"],
+            "green-aventurine": ["rose-quartz", "citrine", "clear-quartz"],
+            "tigers-eye": ["citrine", "black-tourmaline", "clear-quartz"]
+        };
+
+        const dailyStones = [
+            { name: "Аметист", message: "Сьогодні вам потрібен спокій та духовна ясність", emoji: "💜" },
+            { name: "Рожевий кварц", message: "День для любові до себе та відкритості серця", emoji: "💖" },
+            { name: "Цитрин", message: "Час для нових можливостей та достатку", emoji: "🟡" },
+            { name: "Гірський кришталь", message: "Очистіть свої думки та зосередьтеся на цілях", emoji: "💎" },
+            { name: "Зелений авантюрин", message: "Удача та гармонія супроводжуватимуть вас", emoji: "💚" },
+            { name: "Лазурит", message: "Довіртеся своїй мудрості та інтуїції", emoji: "💙" },
+            { name: "Тигрове око", message: "Будьте впевнені у своїх рішеннях", emoji: "🟤" }
+        ];
+
+        let currentRecommendedStone = null;
+        let currentChakraStones = [];
+
+        // Initialize stone selection test
+        function initStoneTest() {
+            const testContainer = document.getElementById('stone-test');
+            testContainer.innerHTML = '';
+            
+            stoneTestQuestions.forEach((q, index) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.className = 'bg-gradient-to-r from-purple-50 to-pink-50 p-6 rounded-lg border-2 border-purple-100';
+                
+                let answersHTML = '';
+                q.answers.forEach((answer, answerIndex) => {
+                    answersHTML += `
+                        <label class="flex items-center p-3 bg-white rounded-lg hover:bg-purple-50 transition-colors cursor-pointer border border-gray-200 hover:border-purple-300">
+                            <input type="radio" name="stone_q${index}" value="${answerIndex}" class="mr-3 text-purple-600">
+                            <span class="text-gray-700">${answer.text}</span>
+                        </label>
+                    `;
+                });
+                
+                questionDiv.innerHTML = `
+                    <p class="font-semibold mb-4 text-purple-800 text-lg">${index + 1}. ${q.question}</p>
+                    <div class="space-y-3">
+                        ${answersHTML}
+                    </div>
+                `;
+                testContainer.appendChild(questionDiv);
+            });
+        }
+
+        // Calculate stone match
+        function calculateStoneMatch() {
+            const stoneScores = {};
+            let answeredQuestions = 0;
+            
+            // Count scores for each stone
+            stoneTestQuestions.forEach((q, index) => {
+                const answer = document.querySelector(`input[name="stone_q${index}"]:checked`);
+                if (answer) {
+                    answeredQuestions++;
+                    const selectedAnswer = q.answers[parseInt(answer.value)];
+                    selectedAnswer.stones.forEach(stone => {
+                        stoneScores[stone] = (stoneScores[stone] || 0) + 1;
+                    });
+                }
+            });
+
+            if (answeredQuestions < stoneTestQuestions.length) {
+                alert('Будь ласка, дайте відповіді на всі запитання!');
+                return;
+            }
+
+            // Find the stone with highest score
+            let maxScore = 0;
+            let recommendedStone = null;
+            
+            Object.keys(stoneScores).forEach(stone => {
+                if (stoneScores[stone] > maxScore) {
+                    maxScore = stoneScores[stone];
+                    recommendedStone = stone;
+                }
+            });
+
+            if (recommendedStone && stoneDetails[recommendedStone]) {
+                currentRecommendedStone = stoneDetails[recommendedStone];
+                showStoneResult(currentRecommendedStone, stoneScores);
+            }
+        }
+
+        function showStoneResult(stone, allScores) {
+            const resultDiv = document.getElementById('stone-match-result');
+            const additionalDiv = document.getElementById('additional-stones');
+            
+            // Show main result
+            resultDiv.innerHTML = `
+                <div class="bg-white p-6 rounded-lg shadow-lg border-2 border-purple-200">
+                    <div class="text-6xl mb-4">${stone.emoji}</div>
+                    <h4 class="text-3xl font-bold text-purple-800 mb-2">${stone.name}</h4>
+                    <p class="text-purple-600 font-medium mb-4">${stone.chakra}</p>
+                    <div class="bg-purple-50 p-4 rounded-lg mb-4">
+                        <h5 class="font-semibold text-purple-800 mb-2">✨ Властивості:</h5>
+                        <p class="text-purple-700">${stone.properties}</p>
+                    </div>
+                    <div class="bg-pink-50 p-4 rounded-lg">
+                        <h5 class="font-semibold text-pink-800 mb-2">📖 Опис:</h5>
+                        <p class="text-pink-700">${stone.description}</p>
+                    </div>
+                </div>
+            `;
+
+            // Show additional recommendations
+            const sortedStones = Object.keys(allScores)
+                .filter(s => s !== Object.keys(stoneDetails).find(key => stoneDetails[key] === stone))
+                .sort((a, b) => allScores[b] - allScores[a])
+                .slice(0, 3);
+
+            let additionalHTML = '<h4 class="text-lg font-semibold text-center mb-4 text-gray-700">Також вам підійдуть:</h4><div class="grid md:grid-cols-3 gap-4">';
+            
+            sortedStones.forEach(stoneKey => {
+                if (stoneDetails[stoneKey]) {
+                    const s = stoneDetails[stoneKey];
+                    additionalHTML += `
+                        <div class="bg-white p-4 rounded-lg shadow border text-center">
+                            <div class="text-3xl mb-2">${s.emoji}</div>
+                            <h5 class="font-semibold text-gray-800">${s.name}</h5>
+                            <p class="text-sm text-gray-600">${s.properties}</p>
+                        </div>
+                    `;
+                }
+            });
+            
+            additionalHTML += '</div>';
+            additionalDiv.innerHTML = additionalHTML;
+
+            document.getElementById('stone-results').classList.remove('hidden');
+            document.getElementById('stone-results').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function orderRecommendedStone() {
+            if (currentRecommendedStone) {
+                scrollToSection('individual');
+                setTimeout(() => {
+                    const desiredStonesField = document.getElementById('desiredStones');
+                    if (desiredStonesField) {
+                        desiredStonesField.value = `${currentRecommendedStone.name} - ${currentRecommendedStone.properties}`;
+                        desiredStonesField.focus();
+                    }
+                }, 500);
+            }
+        }
+
+        function retakeTest() {
+            document.getElementById('stone-results').classList.add('hidden');
+            initStoneTest();
+            document.getElementById('stone-test').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Initialize chakra test
+        function initChakraTest() {
+            const testContainer = document.getElementById('chakra-test-questions');
+            testContainer.innerHTML = '';
+            
+            chakraQuestions.forEach((q, index) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.className = 'bg-white p-4 rounded-lg border border-purple-200';
+                questionDiv.innerHTML = `
+                    <p class="font-medium mb-3 text-purple-800">${index + 1}. ${q.question}</p>
+                    <div class="flex flex-wrap gap-4">
+                        <label class="flex items-center">
+                            <input type="radio" name="chakra_q${index}" value="1" class="mr-2 text-purple-600">
+                            Так
+                        </label>
+                        <label class="flex items-center">
+                            <input type="radio" name="chakra_q${index}" value="0" class="mr-2 text-purple-600">
+                            Ні
+                        </label>
+                        <label class="flex items-center">
+                            <input type="radio" name="chakra_q${index}" value="0.5" class="mr-2 text-purple-600">
+                            Іноді
+                        </label>
+                    </div>
+                `;
+                testContainer.appendChild(questionDiv);
+            });
+        }
+
+        function calculateChakraBalance() {
+            const chakraScores = {
+                "root": 0, "sacral": 0, "solar": 0, "heart": 0,
+                "throat": 0, "third-eye": 0, "crown": 0
+            };
+            const chakraCounts = {
+                "root": 0, "sacral": 0, "solar": 0, "heart": 0,
+                "throat": 0, "third-eye": 0, "crown": 0
+            };
+
+            let answeredQuestions = 0;
+            chakraQuestions.forEach((q, index) => {
+                const answer = document.querySelector(`input[name="chakra_q${index}"]:checked`);
+                if (answer) {
+                    answeredQuestions++;
+                    let score = parseFloat(answer.value);
+                    if (!q.reverse) score = 1 - score; // Reverse scoring for negative questions
+                    
+                    chakraScores[q.chakra] += score;
+                    chakraCounts[q.chakra]++;
+                }
+            });
+
+            if (answeredQuestions < chakraQuestions.length) {
+                alert('Будь ласка, дайте відповіді на всі запитання!');
+                return;
+            }
+
+            // Calculate averages and find imbalanced chakras
+            const imbalanced = [];
+            currentChakraStones = [];
+            
+            Object.keys(chakraScores).forEach(chakra => {
+                if (chakraCounts[chakra] > 0) {
+                    const average = chakraScores[chakra] / chakraCounts[chakra];
+                    if (average < 0.6) { // Threshold for imbalance
+                        imbalanced.push(chakra);
+                        currentChakraStones.push(...chakraRecommendations[chakra].stones);
+                    }
+                }
+            });
+
+            // Show results
+            const resultsContainer = document.getElementById('chakra-recommendations');
+            resultsContainer.innerHTML = '';
+
+            if (imbalanced.length === 0) {
+                resultsContainer.innerHTML = `
+                    <div class="text-center p-6 bg-green-100 rounded-lg">
+                        <div class="text-4xl mb-2">✨</div>
+                        <h4 class="text-xl font-bold text-green-800 mb-2">Ваші чакри в балансі!</h4>
+                        <p class="text-green-700">Продовжуйте підтримувати гармонію з допомогою улюблених каменів</p>
+                    </div>
+                `;
+            } else {
+                imbalanced.forEach(chakra => {
+                    const rec = chakraRecommendations[chakra];
+                    const div = document.createElement('div');
+                    div.className = `p-4 bg-gray-50 border-l-4 rounded-lg`;
+                    div.style.borderLeftColor = getChakraColorHex(rec.color);
+                    div.innerHTML = `
+                        <div class="flex items-center mb-2">
+                            <span class="text-2xl mr-2">${rec.emoji}</span>
+                            <h4 class="font-bold text-gray-800">${rec.name}</h4>
+                        </div>
+                        <p class="text-gray-700 mb-2">Рекомендовані камені:</p>
+                        <p class="font-medium text-gray-800">${rec.stones.join(', ')}</p>
+                    `;
+                    resultsContainer.appendChild(div);
+                });
+
+                function getChakraColorHex(color) {
+                    const colors = {
+                        "red": "#dc2626",
+                        "orange": "#ea580c", 
+                        "yellow": "#eab308",
+                        "green": "#16a34a",
+                        "blue": "#2563eb",
+                        "indigo": "#7c3aed",
+                        "purple": "#9333ea"
+                    };
+                    return colors[color] || "#6b7280";
+                }
+            }
+
+            document.getElementById('chakra-results').classList.remove('hidden');
+            document.getElementById('chakra-results').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function orderChakraStones() {
+            if (currentChakraStones.length > 0) {
+                scrollToSection('individual');
+                setTimeout(() => {
+                    const desiredStonesField = document.getElementById('desiredStones');
+                    if (desiredStonesField) {
+                        desiredStonesField.value = `Камені для балансу чакр: ${currentChakraStones.join(', ')}`;
+                        desiredStonesField.focus();
+                    }
+                }, 500);
+            }
+        }
+
+        function retakeChakraTest() {
+            document.getElementById('chakra-results').classList.add('hidden');
+            initChakraTest();
+            document.getElementById('chakra-test-questions').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function checkCompatibility() {
+            const stone1 = document.getElementById('stone1').value;
+            const stone2 = document.getElementById('stone2').value;
+            const resultDiv = document.getElementById('compatibility-result');
+
+            if (!stone1 || !stone2) {
+                resultDiv.innerHTML = '<p class="text-red-600">Будь ласка, оберіть обидва камені</p>';
+                resultDiv.className = 'p-4 rounded-lg text-center bg-red-50';
+                resultDiv.classList.remove('hidden');
+                return;
+            }
+
+            if (stone1 === stone2) {
+                resultDiv.innerHTML = '<p class="text-yellow-600">Оберіть різні камені для перевірки сумісності</p>';
+                resultDiv.className = 'p-4 rounded-lg text-center bg-yellow-50';
+                resultDiv.classList.remove('hidden');
+                return;
+            }
+
+            const compatible = stoneCompatibility[stone1]?.includes(stone2) || 
+                             stoneCompatibility[stone2]?.includes(stone1);
+
+            if (compatible) {
+                resultDiv.innerHTML = `
+                    <div class="text-4xl mb-2">✨</div>
+                    <h4 class="text-xl font-bold text-green-800 mb-2">Відмінна сумісність!</h4>
+                    <p class="text-green-700">Ці камені чудово доповнюють один одного та підсилюють енергетичні властивості</p>
+                `;
+                resultDiv.className = 'p-4 rounded-lg text-center bg-green-50';
+            } else {
+                resultDiv.innerHTML = `
+                    <div class="text-4xl mb-2">⚡</div>
+                    <h4 class="text-xl font-bold text-orange-800 mb-2">Нейтральна сумісність</h4>
+                    <p class="text-orange-700">Ці камені можна носити разом, але вони не підсилюють один одного</p>
+                `;
+                resultDiv.className = 'p-4 rounded-lg text-center bg-orange-50';
+            }
+
+            resultDiv.classList.remove('hidden');
+        }
+
+        function getDailyStone() {
+            // Use date as seed for consistent daily stone, but add random element for button clicks
+            const today = new Date();
+            const seed = today.getFullYear() * 10000 + (today.getMonth() + 1) * 100 + today.getDate();
+            const randomElement = Math.floor(Math.random() * 1000); // Add randomness for button clicks
+            const stoneIndex = (seed + randomElement) % dailyStones.length;
+            
+            currentDailyStone = dailyStones[stoneIndex];
+            
+            // Add animation effect
+            const emojiEl = document.getElementById('daily-stone-emoji');
+            const nameEl = document.getElementById('daily-stone-name');
+            const messageEl = document.getElementById('daily-stone-message');
+            
+            // Fade out
+            emojiEl.style.opacity = '0';
+            nameEl.style.opacity = '0';
+            messageEl.style.opacity = '0';
+            
+            setTimeout(() => {
+                // Update content
+                emojiEl.textContent = currentDailyStone.emoji;
+                nameEl.textContent = currentDailyStone.name;
+                messageEl.textContent = currentDailyStone.message;
+                
+                // Fade in
+                emojiEl.style.opacity = '1';
+                nameEl.style.opacity = '1';
+                messageEl.style.opacity = '1';
+                
+                document.getElementById('order-daily-stone').classList.remove('hidden');
+            }, 300);
+        }
+
+        function orderDailyStone() {
+            if (currentDailyStone) {
+                scrollToSection('individual');
+                setTimeout(() => {
+                    const desiredStonesField = document.getElementById('desiredStones');
+                    if (desiredStonesField) {
+                        desiredStonesField.value = `${currentDailyStone.name} - камінь дня`;
+                        desiredStonesField.focus();
+                    }
+                }, 500);
+            }
+        }
+
+        // Mobile menu functions
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        function closeMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.add('hidden');
+        }
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            initStoneTest();
+            initChakraTest();
+            getDailyStone();
+        });
+
+        function submitOrder(event) {
+            event.preventDefault();
+            
+            // Collect form data
+            const name = document.getElementById('customerName').value;
+            const jewelryType = document.getElementById('jewelryType').value;
+            const concerns = document.getElementById('concerns').value;
+            const desiredStones = document.getElementById('desiredStones').value;
+            const additionalWishes = document.getElementById('additionalWishes').value;
+            
+            // Collect selected properties
+            const selectedProperties = [];
+            document.querySelectorAll('.property-checkbox:checked').forEach(checkbox => {
+                selectedProperties.push(checkbox.value);
+            });
+            
+            // Create order summary
+            orderText = `🌿 ЗАМОВЛЕННЯ NATURE WHISPER 🌿\n\n`;
+            orderText += `👤 Ім'я: ${name}\n`;
+            orderText += `💎 Тип прикраси: ${jewelryType}\n`;
+            
+            if (concerns) {
+                orderText += `💭 Що турбує: ${concerns}\n`;
+            }
+            
+            if (selectedProperties.length > 0) {
+                orderText += `✨ Бажані властивості: ${selectedProperties.join(', ')}\n`;
+            }
+            
+            if (desiredStones) {
+                orderText += `🔮 Бажані камені: ${desiredStones}\n`;
+            }
+            
+            if (additionalWishes) {
+                orderText += `📝 Додаткові побажання: ${additionalWishes}\n`;
+            }
+            
+            orderText += `\n📱 Зв'яжіться зі мною: @nature.whisperr`;
+            
+            // Show modal with order summary
+            document.getElementById('orderSummary').innerText = orderText;
+            document.getElementById('orderModal').classList.remove('hidden');
+        }
+
+        function orderAvailableItem(itemName, price) {
+            orderText = `🌿 ЗАМОВЛЕННЯ NATURE WHISPER 🌿\n\n`;
+            orderText += `💎 Хочу замовити: ${itemName}\n`;
+            orderText += `💰 Ціна: ${price}\n\n`;
+            orderText += `📱 Зв'яжіться зі мною: @nature.whisperr`;
+            
+            // Show modal with order summary
+            document.getElementById('orderSummary').innerText = orderText;
+            document.getElementById('orderModal').classList.remove('hidden');
+        }
+
+        function copyOrder() {
+            navigator.clipboard.writeText(orderText).then(() => {
+                // Create a beautiful notification
+                const notification = document.createElement('div');
+                notification.className = 'fixed top-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg z-50 transform transition-all duration-300';
+                notification.innerHTML = '✅ Замовлення скопійовано!';
+                document.body.appendChild(notification);
+                
+                setTimeout(() => {
+                    notification.style.transform = 'translateX(100%)';
+                    setTimeout(() => notification.remove(), 300);
+                }, 2000);
+            });
+        }
+
+        function sendToInstagram() {
+            // Copy to clipboard first
+            navigator.clipboard.writeText(orderText).then(() => {
+                // Open Instagram in new tab
+                window.open('https://www.instagram.com/nature.whisperr', '_blank');
+                
+                // Show notification
+                const notification = document.createElement('div');
+                notification.className = 'fixed top-4 right-4 bg-purple-500 text-white px-6 py-3 rounded-lg shadow-lg z-50 transform transition-all duration-300';
+                notification.innerHTML = '📱 Текст скопійовано! Instagram відкрито в новій вкладці';
+                document.body.appendChild(notification);
+                
+                setTimeout(() => {
+                    notification.style.transform = 'translateX(100%)';
+                    setTimeout(() => notification.remove(), 300);
+                }, 3000);
+            });
+        }
+
+        function closeModal() {
+            document.getElementById('orderModal').classList.add('hidden');
+        }
+
+        function orderEnergyService(serviceType) {
+            let serviceName = '';
+            let serviceDescription = '';
+            
+            switch(serviceType) {
+                case 'chakra':
+                    serviceName = 'Розбір чакр';
+                    serviceDescription = 'Діагностика енергетичних центрів з підбором каменів для гармонізації';
+                    break;
+                case 'aura':
+                    serviceName = 'Розбір аури';
+                    serviceDescription = 'Аналіз енергетичного поля з визначенням кольорів та блоків';
+                    break;
+                case 'diagnostics':
+                    serviceName = 'Енергетична діагностика';
+                    serviceDescription = 'Комплексний аналіз енергетичного стану з планом відновлення';
+                    break;
+            }
+            
+            orderText = `🌿 ЗАМОВЛЕННЯ NATURE WHISPER 🌿\n\n`;
+            orderText += `🔮 Послуга: ${serviceName}\n`;
+            orderText += `📋 Опис: ${serviceDescription}\n\n`;
+            orderText += `📱 Зв'яжіться зі мною: @nature.whisperr`;
+            
+            // Show modal with order summary
+            document.getElementById('orderSummary').innerText = orderText;
+            document.getElementById('orderModal').classList.remove('hidden');
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'983cafa9552877c1',t:'MTc1ODY1ODIzNC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
